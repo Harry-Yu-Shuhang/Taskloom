@@ -112,6 +112,11 @@ func (c *cliCatalog) choose(id, task string) (cliTemplate, error) {
 			}
 			continue
 		}
+		// Catalog examples and titles are unambiguous, including inflected
+		// phrases that do not contain any one of the short keywords verbatim.
+		if strings.EqualFold(task, t.Prompt) || strings.EqualFold(task, t.Title) {
+			return t, nil
+		}
 		total := 0
 		for _, kw := range t.Keywords {
 			if strings.Contains(task, strings.ToLower(kw)) {

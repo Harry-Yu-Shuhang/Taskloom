@@ -42,6 +42,13 @@ func TestCLIPlanAndLocales(t *testing.T) {
 		if len(items) != 8 {
 			t.Fatalf("%s: %d templates", lang, len(items))
 		}
+		for _, item := range items {
+			template := item.(map[string]any)
+			doc := cliJSON(t, true, template["prompt"].(string), "plan", "--task", "-", "--lang", lang)
+			if doc["result"].(map[string]any)["template"] != template["id"] {
+				t.Fatalf("%s: failed to match example for %s", lang, template["id"])
+			}
+		}
 		plan := cliJSON(t, true, "", "--lang", lang, "plan", "--template", "review")["result"].(map[string]any)
 		if plan["template"] != "review" || len(plan["skills"].([]any)) != 3 || len(plan["stages"].([]any)) != 3 ||
 			!strings.Contains(plan["brief"].(string), plan["task"].(string)) {
