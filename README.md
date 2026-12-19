@@ -2,7 +2,7 @@
 
 <p align="center"><strong>One task, a brief for each AI client.</strong></p>
 
-<p align="center"><a href="https://github.com/Harry-Yu-Shuhang/Taskloom/releases/latest"><b>Download</b></a> &nbsp; · &nbsp; <a href="docs/cli.md">CLI guide</a> &nbsp; · &nbsp; <a href="THIRD_PARTY_NOTICES.md">Sources & licenses</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://github.com/Harry-Yu-Shuhang/Taskloom/releases/latest"><b>Download</b></a> &nbsp; · &nbsp; <a href="https://harry-yu-shuhang.github.io/Taskloom/">Illustrated tutorial</a> &nbsp; · &nbsp; <a href="docs/cli.md">CLI guide</a> &nbsp; · &nbsp; <a href="THIRD_PARTY_NOTICES.md">Sources & licenses</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a></p>
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.pt.md">Português</a> · <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.ar.md">العربية</a> · <a href="docs/README.ja.md">日本語</a></p>
 
@@ -11,6 +11,8 @@ Taskloom turns a task into editable stages. Pick the skills each stage needs, as
 ![Taskloom planner with a comparison task, its stages and target clients](docs/images/desktop.png)
 
 ## Try a comparison
+
+[Follow the Codex and Claude Code walkthrough](https://harry-yu-shuhang.github.io/Taskloom/) for screenshots, prompts and CLI examples, or [share a workflow idea](https://github.com/Harry-Yu-Shuhang/Taskloom/discussions/1).
 
 > Compare Obsidian, Joplin and Logseq. I need a notes app that works offline on Mac and Windows and exports to Markdown.
 
