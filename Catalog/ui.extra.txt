@@ -1,0 +1,180 @@
+studio|Planificador|Planification|Planer|Planejador|Планировщик|التخطيط|タスク設計
+library|Habilidades|Compétences|Skills|Habilidades|Навыки|المهارات|スキル
+clients|Clientes|Clients|Clients|Clientes|Клиенты|التطبيقات|クライアント
+saved|Mis flujos|Mes flux|Meine Abläufe|Meus fluxos|Мои процессы|مساراتي|マイフロー
+discover|Explorar|Explorer|Entdecken|Explorar|Обзор|استكشاف|テンプレートを探す
+presets|Plantillas|Modèles de flux|Vorlagen|Modelos de fluxo|Шаблоны|القوالب|テンプレート
+recent|Recientes|Récents|Zuletzt gespeichert|Recentes|Недавние|المحفوظة مؤخرًا|最近保存したもの
+local|Solo en este equipo|En local uniquement|Nur lokal|Só neste dispositivo|Только локально|محلي فقط|ローカルのみ
+home|Espacio de trabajo|Espace de travail|Arbeitsbereich|Área de trabalho|Рабочая область|مساحة العمل|ワークスペース
+restore|Restaurar borrador anterior|Rétablir le brouillon précédent|Vorigen Entwurf laden|Restaurar rascunho anterior|Вернуть прошлый черновик|استعادة المسودة السابقة|前の下書きに戻す
+refresh|Volver a buscar|Réanalyser|Neu suchen|Buscar de novo|Обновить|إعادة الفحص|再スキャン
+saveFlow|Guardar flujo|Enregistrer le flux|Ablauf speichern|Salvar fluxo|Сохранить процесс|حفظ المسار|フローを保存
+new|Nueva tarea|Nouvelle tâche|Neue Aufgabe|Nova tarefa|Новая задача|مهمة جديدة|新規タスク
+missing|Falta|Absent|Fehlt|Ausente|Нет|مفقود|未検出
+headline|¿Qué quieres hacer hoy?|Sur quoi travaillez-vous ?|Was hast du heute vor?|O que você quer fazer hoje?|Над чем вы работаете?|ما الذي تريد إنجازه اليوم؟|今日は何をしますか？
+prompt|Describe la tarea para buscar habilidades|Décrivez la tâche pour trouver des compétences|Aufgabe beschreiben und Skills finden|Descreva a tarefa para buscar habilidades|Опишите задачу для подбора навыков|صِف المهمة لاختيار المهارات المناسبة|タスクの内容からスキルを探します
+match|Buscar habilidades|Trouver des compétences|Skills finden|Buscar habilidades|Подобрать навыки|اختيار المهارات|スキルを選ぶ
+stages|Etapas|Étapes|Schritte|Etapas|Этапы|المراحل|作業ステップ
+nStages|Etapas · {0}|Étapes · {0}|Schritte · {0}|Etapas · {0}|Этапы · {0}|المراحل · {0}|ステップ · {0}
+nSkills|Habilidades · {0}|Compétences · {0}|Skills · {0}|Habilidades · {0}|Навыки · {0}|المهارات · {0}|スキル · {0}
+addStage|Añadir etapa|Ajouter une étape|Schritt hinzufügen|Adicionar etapa|Добавить этап|إضافة مرحلة|ステップを追加
+editStage|Editar etapa|Modifier l’étape|Schritt ändern|Editar etapa|Изменить этап|تعديل المرحلة|ステップを編集
+pick|Elegir habilidades|Choisir les compétences|Skills auswählen|Escolher habilidades|Выбрать навыки|تحديد المهارات|スキルを選択
+blank|Empieza con una tarea|Décrivez une tâche|Mit einer Aufgabe beginnen|Comece com uma tarefa|Начните с задачи|ابدأ بوصف مهمة|タスクを入力してください
+manual|Busca habilidades o añade una etapa a mano.|Cherchez des compétences ou ajoutez une étape manuellement.|Suche Skills oder füge einen Schritt von Hand hinzu.|Busque habilidades ou adicione uma etapa manualmente.|Подберите навыки или добавьте этап вручную.|اختر المهارات أو أضف مرحلة يدويًا.|スキルを選ぶか、手動でステップを追加します。
+targets|Destinos|Clients cibles|Ziel-Clients|Destinos|Целевые клиенты|التطبيقات المستهدفة|対象クライアント
+manage|Gestionar|Gérer|Verwalten|Gerenciar|Управление|إدارة|管理
+brief|Instrucciones|Consignes|Auftrag|Instruções|Инструкции|تعليمات المهمة|タスク指示
+handoff|Copia las instrucciones y pégalas en el cliente para empezar.|Copiez les consignes dans votre client pour démarrer.|Kopiere die Anweisungen zum Start in deinen Client.|Copie as instruções e cole no cliente para começar.|Скопируйте инструкции и вставьте в клиент для начала работы.|انسخ التعليمات والصقها في التطبيق للبدء.|指示をコピーし、クライアントに貼り付けて始めます。
+viewBrief|Ver y copiar|Voir et copier|Ansehen und kopieren|Ver e copiar|Просмотр и копирование|عرض ونسخ|確認してコピー
+changed|Tarea editada|Tâche modifiée|Aufgabe geändert|Tarefa editada|Задача изменена|عُدّلت المهمة|タスク変更済み
+reuse|Mantener etapas|Garder les étapes|Schritte behalten|Manter etapas|Оставить этапы|إبقاء المراحل|手順をそのまま使う
+matched|Coincidencias · {0}|Compétences trouvées · {0}|Passende Skills · {0}|Habilidades sugeridas · {0}|Подобрано навыков · {0}|المهارات المطابقة · {0}|一致したスキル · {0}
+need|Añadir {0}|Ajouter {0}|{0} ergänzen|Adicionar {0}|Добавить {0}|إضافة {0}|{0} 件追加
+ready|Listo|Prêt|Bereit|Pronto|Готово|جاهز|準備完了
+absent|No detectado|Non détecté|Nicht erkannt|Não detectado|Не найден|غير موجود|未検出
+assigned|Etapas asignadas|Étapes affectées|Zugewiesen|Etapas atribuídas|Назначены этапы|مراحل مسندة|割り当て済み
+collapse|Ver menos|Réduire|Weniger anzeigen|Ver menos|Свернуть|عرض أقل|折りたたむ
+more|Otros clientes · {0}|Autres clients · {0}|Weitere Clients · {0}|Outros clientes · {0}|Другие клиенты · {0}|تطبيقات أخرى · {0}|その他のクライアント · {0}
+sync|Sincronizar|Synchroniser|Skills abgleichen|Sincronizar|Синхронизация|مزامنة المهارات|スキル同期
+targetsCount|Clientes · {0}|Clients · {0}|Clients · {0}|Clientes · {0}|Клиенты · {0}|التطبيقات · {0}|対象 · {0}
+preview|Ver cambios|Aperçu des changements|Vorschau|Prévia da sincronização|Проверить изменения|معاينة المزامنة|同期をプレビュー
+previewNote|Solo se aplica si confirmas|Aucun changement sans confirmation|Änderungen erst nach Bestätigung|Só muda após a confirmação|Изменения после подтверждения|لا تغييرات قبل التأكيد|確認するまで変更しません
+merged|Consulta {0} habilidades únicas y sus fuentes.|Parcourez {0} compétences distinctes et vérifiez leur origine.|{0} verschiedene Skills und ihre Quellen ansehen.|Confira {0} habilidades únicas e suas fontes.|Здесь {0} уникальных навыков и их источники.|استعرض {0} من المهارات الفريدة وتحقق من مصادرها.|重複を除いた {0} 件のスキルと出典を確認できます。
+search|Buscar por habilidad o uso|Chercher par nom ou usage|Nach Skill oder Zweck suchen|Buscar por habilidade ou uso|Поиск по названию или цели|بحث بالاسم أو الغرض|名前や用途で検索
+filter|Filtrar por fuente|Filtrer par source|Nach Quelle filtern|Filtrar por fonte|Фильтр по источнику|تصفية حسب المصدر|出典で絞り込む
+all|Todas las fuentes|Toutes les sources|Alle Quellen|Todas as fontes|Все источники|كل المصادر|すべての出典
+picked|En este flujo|Dans ce flux|In diesem Ablauf|Neste fluxo|В этом процессе|في هذا المسار|このフローで使用中
+conflict|Conflictos|Conflits|Konflikte|Conflitos|Конфликты|تعارضات|競合
+shared|Compartidas|Partagées|Geteilt|Compartilhadas|Общие|مشتركة|共有
+builtin|Integradas|Intégrées|Integriert|Integradas|Встроенные|مدمجة|内蔵
+inUse|Seleccionada|Sélectionnée|Ausgewählt|Selecionada|Выбрано|محددة|選択済み
+noMatch|Sin resultados|Aucun résultat|Keine Treffer|Nenhum resultado|Ничего не найдено|لا نتائج|該当なし
+tryAgain|Cambia la búsqueda o el filtro.|Modifiez la recherche ou le filtre.|Passe die Suche oder den Filter an.|Altere a busca ou o filtro.|Измените запрос или фильтр.|جرّب بحثًا أو مرشحًا آخر.|検索条件やフィルターを変更してください。
+detected|Detectado|Détecté|Erkannt|Detectado|Найден|موجود|検出済み
+folders|Carpetas de cliente detectadas · {0}. Los nombres de modelos y MCP son locales. No se prueban las conexiones.|Dossiers clients trouvés · {0}. Les noms des modèles et MCP viennent des réglages locaux. Les connexions ne sont pas testées.|Gefundene Client-Ordner · {0}. Modell- und MCP-Namen stammen aus lokalen Einstellungen. Verbindungen werden nicht getestet.|Pastas de clientes encontradas · {0}. Os nomes de modelos e MCP vêm das configurações locais. As conexões não são testadas.|Найдено папок клиентов · {0}. Имена моделей и MCP взяты из локальных настроек. Соединения не проверялись.|عدد مجلدات التطبيقات المكتشفة {0}. أسماء النماذج وخوادم MCP من الإعدادات المحلية، ولم تُختبر الاتصالات.|設定フォルダを {0} 件検出。モデルと MCP の名前はローカル設定から取得し、接続テストは行いません。
+unknown|Sin detectar|Aucun|Keine gefunden|Não encontrado|Не найдено|لا يوجد|なし
+managed|{0} presentes · {1} gestionadas|{0} présentes · {1} gérées|{0} vorhanden · {1} verwaltet|{0} presentes · {1} gerenciadas|Всего {0} · Под управлением {1}|المتوفرة {0} · المُدارة {1}|既存 {0} 件 · 管理中 {1} 件
+model|Modelo|Modèle|Modell|Modelo|Модель|النموذج|モデル
+absentText|Puedes previsualizar esta carpeta. La sincronización no instala el cliente.|Vous pouvez prévisualiser ce dossier. La synchronisation n’installe pas le client.|Eine Vorschau ist möglich. Der Abgleich installiert keinen Client.|Você pode visualizar a pasta. A sincronização não instala o cliente.|Папку можно просмотреть. Синхронизация не устанавливает клиент.|يمكن معاينة المجلد. المزامنة لا تثبت التطبيق.|フォルダのプレビューが可能です。同期でクライアントはインストールされません。
+release|Quitar enlaces gestionados|Retirer les liens gérés|Verwaltete Links entfernen|Remover links gerenciados|Убрать управляемые ссылки|إزالة الروابط المُدارة|管理対象のリンクを解除
+undoSync|Deshacer sincronización|Annuler la synchro|Abgleich rückgängig|Desfazer sincronização|Отменить синхронизацию|تراجع عن المزامنة|同期を元に戻す
+reveal|Ver en carpeta|Afficher le dossier|Im Ordner zeigen|Mostrar na pasta|Показать в папке|عرض في المجلد|フォルダを開く
+targeted|Seleccionado|Sélectionné|Ausgewählt|Selecionado|Выбран|محدد|選択済み
+use|Elegir cliente|Choisir le client|Client wählen|Escolher cliente|Выбрать клиент|اختيار التطبيق|対象に追加
+savedHelp|Carga y edita tus flujos guardados. Cargarlos no cambia los clientes.|Chargez et ajustez vos flux enregistrés sans modifier vos clients.|Gespeicherte Abläufe laden und bearbeiten. Das Laden verändert deine Clients nicht.|Carregue e edite fluxos salvos. Carregá-los não altera os clientes.|Загружайте и меняйте сохранённые процессы. Загрузка не меняет настройки клиентов.|حمّل المسارات المحفوظة وعدّلها. لن يؤدي تحميلها إلى تغيير التطبيقات.|保存したフローを読み込んで編集できます。読み込むだけではクライアントは変更されません。
+back|Volver al planificador|Retour au plan|Zurück zum Planer|Voltar ao planejador|К планировщику|عودة للتخطيط|タスク設計に戻る
+delete|Eliminar flujo|Supprimer le flux|Ablauf löschen|Excluir fluxo|Удалить процесс|حذف المسار|フローを削除
+custom|Flujo personalizado|Flux personnalisé|Eigener Ablauf|Fluxo personalizado|Свой процесс|مسار مخصص|カスタムフロー
+load|Cargar|Charger|Laden|Carregar|Загрузить|تحميل|読み込む
+noneSaved|Aún no hay flujos guardados|Aucun flux enregistré|Keine gespeicherten Abläufe|Nenhum fluxo salvo|Сохранённых процессов нет|لا توجد مسارات محفوظة|保存したフローはありません
+saveHint|Guarda un flujo en el planificador para verlo aquí.|Enregistrez un flux dans l’outil de planification pour le voir ici.|Speichere einen Ablauf im Planer, um ihn hier zu sehen.|Salve um fluxo no planejador para vê-lo aqui.|Сохраните процесс в планировщике, и он появится здесь.|احفظ مسارًا في صفحة التخطيط ليظهر هنا.|タスク設計でフローを保存すると、ここに表示されます。
+close|Cerrar|Fermer|Schließen|Fechar|Закрыть|إغلاق|閉じる
+cancel|Cancelar|Annuler|Abbrechen|Cancelar|Отмена|إلغاء|キャンセル
+noDesc|Sin descripción|Aucune description|Keine Beschreibung|Sem descrição|Нет описания|لا يوجد وصف|説明なし
+conflictText|Hay versiones distintas con este nombre. Se omiten al buscar. Cada cliente conserva su copia y se bloquean los enlaces nuevos.|Plusieurs versions portent ce nom. Elles sont ignorées lors de la sélection. Les clients gardent leur copie et aucun lien n’est ajouté.|Es gibt mehrere Versionen mit demselben Namen. Die Zuordnung überspringt sie. Vorhandene Kopien bleiben erhalten. Neue Links sind gesperrt.|Há versões diferentes com este nome. Elas não entram na seleção automática. Cada cliente mantém sua cópia e novos links são bloqueados.|У навыка с таким именем несколько версий. Автоподбор их пропускает. Копии сохраняются, новые ссылки заблокированы.|لهذا الاسم إصدارات مختلفة. يتخطاها الاختيار التلقائي. يحتفظ كل تطبيق بنسخته وتُمنع الروابط الجديدة.|同名のスキルに複数のバージョンがあります。自動選択をスキップし、既存のコピーを保持して新しいリンクをブロックします。
+sources|Fuentes|Sources|Quellen|Fontes|Источники|المصادر|出典
+addTo|Añadir a esta tarea|Ajouter à cette tâche|Zur Aufgabe hinzufügen|Adicionar a esta tarefa|Добавить к задаче|إضافة إلى المهمة|このタスクに追加
+showSource|Ver fuente|Voir la source|Quelle anzeigen|Ver fonte|Показать источник|عرض المصدر|出典を表示
+addToStage|Añadir a etapa|Ajouter à l’étape|Zum Schritt hinzufügen|Adicionar à etapa|Добавить в этап|إضافة للمرحلة|ステップに追加
+nameStage|Nombre de etapa|Nom de l’étape|Schrittname|Nome da etapa|Название этапа|اسم المرحلة|ステップ名
+role|Rol|Rôle|Rolle|Função|Роль|الدور|担当
+goal|Entregable|Livrable|Ergebnis|Entrega|Результат|المخرج المطلوب|成果物
+client|Cliente|Client|Client|Cliente|Клиент|التطبيق|クライアント
+inherit|Usar clientes seleccionados|Utiliser les clients sélectionnés|Gewählte Clients verwenden|Usar clientes selecionados|Использовать выбранные клиенты|استخدام التطبيقات المحددة|選択中のクライアントを使用
+stageSkills|Habilidades de la etapa|Compétences de l’étape|Skills für diesen Schritt|Habilidades da etapa|Навыки этапа|مهارات المرحلة|ステップのスキル
+removeStage|Eliminar etapa|Supprimer l’étape|Schritt löschen|Excluir etapa|Удалить этап|حذف المرحلة|ステップを削除
+up|Subir|Monter|Nach oben|Subir|Вверх|نقل لأعلى|上に移動
+down|Bajar|Descendre|Nach unten|Descer|Вниз|نقل لأسفل|下に移動
+saveChanges|Guardar cambios|Enregistrer|Speichern|Salvar alterações|Сохранить|حفظ التغييرات|変更を保存
+suggest|Modelo y MCP|Modèle et MCP|Modell und MCP|Modelo e MCP|Модель и MCP|النموذج وMCP|モデルと MCP
+briefOnly|Solo sugerencias|Suggestions uniquement|Nur Vorschläge|Apenas sugestões|Только подсказки|اقتراحات فقط|指示にのみ記載
+defaultModel|Por defecto del cliente|Par défaut du client|Client-Standard|Padrão do cliente|Как в клиенте|إعداد التطبيق الافتراضي|クライアントの設定
+noMCP|No se encontraron nombres de MCP.|Aucun nom de serveur MCP trouvé.|Keine MCP-Namen gefunden.|Nenhum nome de MCP encontrado.|Имена MCP не найдены.|لم نعثر على أسماء خوادم MCP.|MCP 名が見つかりません。
+modelHelp|Comprueba la disponibilidad en el cliente. Aquí no se cambian los modelos, las claves ni los ajustes de MCP.|Vérifiez la disponibilité dans le client. Les modèles, clés et réglages MCP ne changent pas.|Prüfe die Verfügbarkeit im Client. Modelle, Schlüssel und MCP-Einstellungen bleiben unverändert.|Confira a disponibilidade no cliente. Modelos, chaves e ajustes de MCP não serão alterados.|Проверьте доступность в клиенте. Модели, ключи и параметры MCP не изменятся.|تحقق من التوفر في التطبيق. لن تتغير النماذج أو المفاتيح أو إعدادات MCP.|利用可否はクライアントでご確認ください。モデルやキー、MCP の設定は変更しません。
+selectedCount|Selección · {0}|Sélection · {0}|Ausgewählt · {0}|Seleção · {0}|Выбрано · {0}|المحددة · {0}|選択済み · {0}
+noSelection|Sin selección|Aucune sélection|Nichts ausgewählt|Nada selecionado|Ничего не выбрано|لم تحدد شيئًا|未選択
+worker|Responsable|Responsable|Ausführende Person|Responsável|Исполнитель|المنفّذ|実行担当
+requiredStage|Indica el nombre y el entregable de la etapa.|Indiquez le nom de l’étape et le livrable.|Gib den Namen des Schritts und das erwartete Ergebnis ein.|Informe o nome da etapa e a entrega.|Укажите название и результат этапа.|أدخل اسم المرحلة والمخرج المطلوب.|ステップ名と成果物を入力してください。
+allStages|Todas las etapas|Toutes les étapes|Alle Schritte|Todas as etapas|Все этапы|كل المراحل|全ステップ
+chooseBrief|Copia todas las etapas o elige un cliente. No se envía nada automáticamente.|Copiez toutes les étapes ou choisissez un client. Aucun envoi automatique.|Kopiere alle Schritte oder wähle einen Client. Es wird nichts automatisch gesendet.|Copie todas as etapas ou escolha um cliente. Nada é enviado automaticamente.|Скопируйте все этапы или выберите один клиент. Автоматической отправки нет.|انسخ كل المراحل أو اختر تطبيقًا واحدًا. لا يُرسل أي شيء تلقائيًا.|すべてのステップまたは特定のクライアントの指示をコピーします。自動送信はしません。
+copy|Copiar|Copier|Kopieren|Copiar|Копировать|نسخ|コピー
+syncHelp|Se crearán enlaces en las carpetas de habilidades del usuario. Solo se retirarán enlaces antiguos gestionados por Taskloom. El cambio afecta a todos los proyectos.|Des liens seront créés dans les dossiers de compétences de l’utilisateur. Seuls les anciens liens gérés par Taskloom peuvent être retirés. Tous les projets sont concernés.|In den Skill-Ordnern des Benutzers werden Links angelegt. Nur alte, von Taskloom verwaltete Links werden entfernt. Die Änderungen gelten für alle Projekte.|Serão criados links nas pastas de habilidades do usuário. Só os links antigos gerenciados pelo Taskloom poderão ser removidos. Isso afeta todos os projetos.|В пользовательских папках навыков появятся ссылки. Удаляются только старые ссылки Taskloom. Изменения затронут все проекты.|ستُنشأ روابط في مجلدات مهارات المستخدم. لا تُزال إلا الروابط القديمة التي يديرها Taskloom. تسري التغييرات على جميع المشاريع.|ユーザーのスキルフォルダにリンクを作成します。削除するのは Taskloom が管理する古いリンクだけです。全プロジェクトに反映されます。
+add|Añadir|Ajouter|Hinzufügen|Adicionar|Добавить|إضافة|追加
+keep|Conservar|Conserver|Behalten|Manter|Оставить|إبقاء|保持
+remove|Desvincular|Délier|Link lösen|Desvincular|Убрать ссылку|فك الربط|リンク解除
+blocked|Bloqueado|Bloqué|Blockiert|Bloqueado|Блокировка|محظور|ブロック
+resolve|Desmarca las habilidades o los destinos en conflicto y vuelve a revisar los cambios.|Désélectionnez les compétences ou les cibles en conflit, puis relancez l’aperçu.|Wähle die betroffenen Skills oder Ziele ab und öffne die Vorschau erneut.|Desmarque as habilidades ou os destinos em conflito e abra a prévia de novo.|Снимите выбор с конфликтующих навыков или клиентов и снова проверьте изменения.|ألغِ تحديد المهارات أو التطبيقات المتعارضة ثم عاين المزامنة مجددًا.|競合するスキルや対象の選択を解除して、再度プレビューしてください。
+undoHelp|Puedes deshacer la última sincronización de cada cliente. Algunos requieren una sesión nueva.|La dernière synchronisation peut être annulée par client. Certains exigent une nouvelle session.|Der letzte Abgleich lässt sich pro Client rückgängig machen. Manche Clients brauchen eine neue Sitzung.|É possível desfazer a última sincronização de cada cliente. Alguns exigem uma nova sessão.|Последнюю синхронизацию можно отменить для каждого клиента. Иногда нужен новый сеанс.|يمكن التراجع عن آخر مزامنة لكل تطبيق. قد تتطلب بعض التطبيقات جلسة جديدة.|直前の同期はクライアントごとに取り消せます。新しいセッションが必要な場合があります。
+noChanges|Los clientes ya tienen estas habilidades. Copia las instrucciones para empezar.|Vos clients disposent déjà de ces compétences. Copiez les consignes pour commencer.|Die Clients haben diese Skills bereits. Kopiere zum Start den Auftrag.|Os clientes já têm essas habilidades. Copie as instruções para começar.|В клиентах уже есть эти навыки. Скопируйте инструкции, чтобы начать.|هذه المهارات متوفرة في التطبيقات. انسخ التعليمات للبدء.|選択したスキルはすでにあります。指示をコピーして始めましょう。
+confirm|Confirmar · {0}|Confirmer · {0}|Bestätigen · {0}|Confirmar · {0}|Подтвердить · {0}|تأكيد · {0}|同期を確定 · {0}
+partial|Sincronización incompleta|Synchronisation incomplète|Abgleich unvollständig|Sincronização incompleta|Синхронизация не завершена|لم تكتمل المزامنة|同期未完了
+completed|Se actualizó {0}. Puedes deshacerlo en Clientes.|Mise à jour de {0}. Annulation possible dans Clients.|{0} aktualisiert. Unter „Clients“ rückgängig machen.|{0} atualizado. Desfaça em Clientes.|Обновлено · {0}. Отмена в разделе «Клиенты».|تم تحديث {0}. يمكنك التراجع من صفحة التطبيقات.|{0} を更新しました。クライアント画面で取り消せます。
+stopped|No se han cambiado otros clientes.|Aucun autre client n’a été modifié.|Keine weiteren Clients geändert.|Nenhum outro cliente foi alterado.|Остальные клиенты не изменены.|لم تتغير التطبيقات الأخرى.|他のクライアントは変更していません。
+ok|Entendido|Compris|OK|Entendi|Понятно|حسنًا|OK
+flowName|Nombre del flujo|Nom du flux|Name des Ablaufs|Nome do fluxo|Название процесса|اسم المسار|フロー名
+saveText|Guarda la tarea, las etapas, las habilidades y los clientes. Si usas el mismo nombre, se actualizará el flujo guardado.|Enregistrez la tâche, les étapes, les compétences et les clients. Un nom existant met à jour le flux correspondant.|Aufgabe, Schritte, Skills und Clients speichern. Ein bereits verwendeter Name aktualisiert den vorhandenen Ablauf.|Salve a tarefa, as etapas, as habilidades e os clientes. Se usar o mesmo nome, o fluxo salvo será atualizado.|Сохраняются задача, этапы, навыки и клиенты. Если имя совпадает, сохранённый процесс обновится.|احفظ المهمة والمراحل والمهارات والتطبيقات. استخدام الاسم نفسه يحدّث المسار المحفوظ.|タスク、手順、スキル、クライアントを保存します。同じ名前を使うと既存のフローが更新されます。
+save|Guardar|Enregistrer|Speichern|Salvar|Сохранить|حفظ|保存
+about|Acerca de Taskloom|À propos de Taskloom|Über Taskloom|Sobre o Taskloom|О Taskloom|حول Taskloom|Taskloom について
+aboutText|Selección local, etapas editables y enlaces reversibles. Sin telemetría ni peticiones a modelos de IA. No introduzcas claves en la tarea.|Sélection locale, étapes modifiables et liens réversibles. Aucune télémétrie ni requête à une IA. Ne saisissez pas de clés dans la tâche.|Lokale Zuordnung, anpassbare Schritte und rückgängig machbare Links. Keine Telemetrie oder KI-Anfragen. Gib keine Schlüssel in die Aufgabe ein.|Seleção local, etapas editáveis e links reversíveis. Sem telemetria ou chamadas de IA. Não informe chaves na tarefa.|Локальный подбор, редактируемые этапы и отмена изменений ссылок. Нет телеметрии и запросов к ИИ. Не указывайте ключи в задаче.|اختيار محلي ومراحل قابلة للتعديل وروابط يمكن التراجع عنها. لا تُرسل بيانات تتبع أو طلبات للذكاء الاصطناعي. لا تُدخل مفاتيح سرية في المهمة.|ローカルでスキルを選び、手順を編集してリンクの変更を取り消せます。利用統計の送信や AI へのリクエストはありません。秘密鍵などは入力しないでください。
+emptyPrompt|Describe primero la tarea.|Décrivez d’abord la tâche.|Beschreibe zuerst die Aufgabe.|Descreva a tarefa primeiro.|Сначала опишите задачу.|صِف المهمة أولًا.|まずタスクを入力してください。
+pickManually|No hay coincidencias. Elige habilidades en cada etapa.|Aucun résultat. Choisissez les compétences à chaque étape.|Keine Treffer. Wähle die Skills je Schritt aus.|Nenhum resultado. Escolha as habilidades em cada etapa.|Совпадений нет. Выберите навыки для каждого этапа.|لا تطابق. حدّد المهارات في كل مرحلة.|一致するスキルはありません。各ステップで選んでください。
+nameMissing|Indica un nombre para el flujo.|Nommez le flux.|Benenne den Ablauf.|Informe um nome para o fluxo.|Назовите процесс.|أدخل اسم المسار.|フロー名を入力してください。
+savedNotice|Flujo guardado|Flux enregistré|Ablauf gespeichert|Fluxo salvo|Процесс сохранён|تم حفظ المسار|フローを保存しました
+deleteConfirm|¿Eliminar «{0}»? Se conservarán el borrador y los archivos de los clientes.|Supprimer « {0} » ? Le brouillon et les fichiers des clients seront conservés.|„{0}“ löschen? Entwurf und Client-Dateien bleiben erhalten.|Excluir “{0}”? O rascunho e os arquivos dos clientes serão mantidos.|Удалить «{0}»? Черновик и файлы клиентов сохранятся.|هل تريد حذف «{0}»؟ ستبقى المسودة وملفات التطبيقات.|「{0}」を削除しますか？下書きとクライアントのファイルは残ります。
+deleteAction|Eliminar|Supprimer|Löschen|Excluir|Удалить|حذف|削除
+removeConfirm|¿Quitar «{0}» del borrador? Las sincronizaciones anteriores se mantienen.|Retirer « {0} » du brouillon ? Les synchronisations précédentes seront conservées.|„{0}“ aus dem Entwurf entfernen? Bisherige Abgleiche bleiben bestehen.|Remover “{0}” do rascunho? As sincronizações anteriores serão mantidas.|Убрать «{0}» из черновика? Прошлые синхронизации сохранятся.|هل تريد إزالة «{0}» من المسودة؟ لن تتأثر المزامنات السابقة.|下書きから「{0}」を外しますか？以前の同期には影響しません。
+oneTarget|Elige otro cliente predeterminado antes de quitar este.|Choisissez un autre client par défaut avant de retirer celui-ci.|Wähle zuerst einen anderen Standard-Client.|Escolha outro cliente padrão antes de remover este.|Сначала выберите другой клиент по умолчанию.|اختر تطبيقًا افتراضيًا آخر قبل إزالة هذا التطبيق.|先に別の既定クライアントを選んでください。
+clipboard|Portapapeles no disponible. Selecciona el texto y cópialo a mano.|Presse-papiers indisponible. Sélectionnez le texte et copiez-le manuellement.|Zwischenablage nicht verfügbar. Markiere und kopiere den Text manuell.|Área de transferência indisponível. Selecione e copie o texto manualmente.|Буфер обмена недоступен. Выделите и скопируйте текст вручную.|الحافظة غير متاحة. حدّد النص وانسخه يدويًا.|クリップボードを使えません。テキストを選択してコピーしてください。
+copied|Copiado. Pega el texto en el cliente para empezar.|Copié. Collez le texte dans le client pour démarrer.|Kopiert. Zum Start in den Client einfügen.|Copiado. Cole no cliente para começar.|Скопировано. Вставьте в клиент для начала работы.|تم النسخ. الصق النص في التطبيق للبدء.|コピーしました。クライアントに貼り付けて始めましょう。
+unlinkText|Solo se quitarán estos enlaces gestionados de {0}. Los archivos originales se conservarán.|Seuls ces liens gérés seront retirés de {0}. Les originaux seront conservés.|Nur diese verwalteten Links aus {0} entfernen. Originaldateien bleiben erhalten.|Só estes links gerenciados serão removidos de {0}. Os arquivos originais serão mantidos.|Из {0} будут убраны только эти управляемые ссылки. Исходные файлы сохранятся.|ستُزال هذه الروابط المُدارة فقط من {0}. ستبقى الملفات الأصلية.|{0} から以下の管理対象リンクだけを外します。元ファイルは残ります。
+undoText|¿Restaurar los enlaces gestionados anteriores de {0}?|Restaurer les liens gérés précédents de {0} ?|Vorherige verwaltete Links in {0} wiederherstellen?|Restaurar os links gerenciados anteriores de {0}?|Восстановить прежний набор управляемых ссылок в {0}?|هل تريد استعادة الروابط المُدارة السابقة في {0}؟|{0} の管理対象リンクを直前の同期前の状態に戻しますか？
+undoNotice|Última sincronización deshecha|Dernière synchronisation annulée|Letzter Abgleich rückgängig gemacht|Última sincronização desfeita|Последняя синхронизация отменена|تم التراجع عن آخر مزامنة|直前の同期を取り消しました
+added|Añadido a {0}|Ajouté à {0}|Zu „{0}“ hinzugefügt|Adicionado a {0}|Добавлено в «{0}»|أُضيف إلى {0}|「{0}」に追加しました
+startError|Error de inicio|Échec du démarrage|Start fehlgeschlagen|Falha ao iniciar|Не удалось запустить|تعذر البدء|起動できません
+retry|Reintentar|Réessayer|Erneut versuchen|Tentar novamente|Повторить|إعادة المحاولة|再試行
+auto|Idioma del sistema|Langue du système|Systemsprache|Idioma do sistema|Язык системы|لغة النظام|システムの言語
+language|Idioma|Langue|Sprache|Idioma|Язык|اللغة|言語
+briefGoal|Tarea|Tâche|Aufgabe|Tarefa|Задача|المهمة|タスク
+briefPlan|Flujo de trabajo|Déroulement|Ablauf|Fluxo de trabalho|Порядок работы|مسار العمل|作業手順
+stage|Etapa {0}|Étape {0}|Schritt {0}|Etapa {0}|Этап {0}|المرحلة {0}|ステップ {0}
+briefClient|Cliente asignado|Client désigné|Zugewiesener Client|Cliente atribuído|Назначенный клиент|التطبيق المعيّن|担当クライアント
+briefSkills|Habilidades preferidas|Compétences à privilégier|Bevorzugte Skills|Habilidades preferenciais|Предпочтительные навыки|المهارات المفضلة|優先スキル
+briefMCP|Servidores MCP preferidos, si están disponibles|Serveurs MCP à privilégier si disponibles|Bevorzugte MCP-Server, falls verfügbar|Servidores MCP preferenciais, se disponíveis|Предпочтительные серверы MCP при наличии|خوادم MCP المفضلة إن توفرت|利用可能な場合に優先する MCP サーバー
+briefModel|Modelo sugerido|Modèle suggéré|Empfohlenes Modell|Modelo sugerido|Предлагаемая модель|النموذج المقترح|推奨モデル
+briefEnd|Usa solo las herramientas y los permisos disponibles. Indica las dependencias que falten y guarda el resultado de cada etapa. Pide permiso antes de publicar, gastar dinero o eliminar archivos.|Utilisez uniquement les outils et autorisations disponibles. Signalez les dépendances manquantes et conservez le livrable de chaque étape. Demandez confirmation avant de publier, de payer ou de supprimer des fichiers.|Nutze nur verfügbare Werkzeuge und Berechtigungen. Nenne fehlende Abhängigkeiten und sichere jedes Zwischenergebnis. Frage vor Veröffentlichungen, Ausgaben oder dem Löschen von Dateien nach.|Use apenas as ferramentas e permissões disponíveis. Indique as dependências ausentes e guarde a entrega de cada etapa. Peça confirmação antes de publicar, gastar dinheiro ou excluir arquivos.|Используйте только доступные инструменты и права. Укажите недостающие зависимости и сохраните результат каждого этапа. Запросите подтверждение перед публикацией, оплатой или удалением файлов.|استخدم الأدوات والصلاحيات المتاحة فقط. بيّن المتطلبات الناقصة واحتفظ بمخرج كل مرحلة. اطلب التأكيد قبل النشر أو الإنفاق أو حذف الملفات.|利用できるツールと権限の範囲で作業してください。不足している依存関係を示し、各ステップの成果物を残してください。公開、支払い、ファイル削除の前に確認を取ってください。
+exploreHelp|Explora flujos abiertos, revisa los pasos y las fuentes y adapta una copia a tus necesidades.|Parcourez les flux ouverts, consultez les étapes et les sources, puis adaptez une copie.|Erkunde offene Abläufe, prüfe Schritte und Quellen und passe eine Kopie an.|Explore fluxos abertos, confira as etapas e as fontes e personalize uma cópia.|Изучите открытые процессы, проверьте этапы и источники и настройте свою копию.|تصفّح مسارات العمل المفتوحة، وراجع الخطوات والمصادر، ثم خصّص نسخة لك.|公開フローの手順や出典を確認し、コピーして自分の作業に合わせます。
+view|Detalles|Détails|Details|Detalhes|Подробнее|التفاصيل|詳細
+source|Referencia|Référence|Referenz|Referência|Источник|المرجع|参考資料
+useTemplate|Usar plantilla|Utiliser ce modèle|Vorlage verwenden|Usar modelo|Взять шаблон|استخدام القالب|テンプレートを使う
+license|Licencia de origen|Licence de la source|Quelllizenz|Licença da fonte|Лицензия источника|ترخيص المصدر|出典のライセンス
+sample|Tarea de ejemplo|Exemple de tâche|Beispielaufgabe|Exemplo de tarefa|Пример задачи|مثال لمهمة|タスクの例
+copyLink|Copiar enlace de origen|Copier le lien source|Link zur Quelle kopieren|Copiar link da fonte|Копировать ссылку|نسخ رابط المصدر|出典の URL をコピー
+linkCopied|Enlace copiado|Lien copié|Link zur Quelle kopiert|Link da fonte copiado|Ссылка скопирована|نُسخ رابط المصدر|出典の URL をコピーしました
+allTemplates|Todas las plantillas|Tous les modèles|Alle Vorlagen|Todos os modelos|Все шаблоны|كل القوالب|すべてのテンプレート
+generic|Tarea personalizada|Tâche personnalisée|Eigene Aufgabe|Tarefa personalizada|Своя задача|مهمة مخصصة|カスタムタスク
+clarify|Definir el alcance|Définir le périmètre|Umfang klären|Definir escopo|Уточнить объём|تحديد النطاق|範囲を明確にする
+clarifyGoal|Enumera el resultado esperado, los datos disponibles y las restricciones. Pregunta solo por los detalles imprescindibles que falten.|Précisez le résultat attendu, les données disponibles et les contraintes. Ne demandez que les éléments indispensables qui manquent.|Benenne Ziel, verfügbare Daten und Einschränkungen. Frage nur nach fehlenden Angaben, die für das Ergebnis wichtig sind.|Liste o resultado esperado, os dados disponíveis e as restrições. Pergunte só pelos detalhes essenciais que faltam.|Перечислите ожидаемый результат, доступные материалы и ограничения. Уточните только недостающие сведения, от которых зависит результат.|حدّد النتيجة المطلوبة والمدخلات المتاحة والقيود. لا تسأل إلا عن التفاصيل الأساسية الناقصة.|必要な成果物、手元の資料、制約を列挙し、不可欠な不足情報だけを確認してください。
+execute|Crear un borrador|Préparer un brouillon|Entwurf erstellen|Criar rascunho|Подготовить черновик|إنشاء مسودة|初稿を作成
+executeGoal|Prepara la primera versión de lo solicitado e indica los supuestos.|Préparez une première version du livrable et précisez vos hypothèses.|Erstelle eine erste Fassung und benenne deine Annahmen.|Prepare a primeira versão da entrega solicitada e indique as premissas.|Подготовьте первую версию результата и укажите допущения.|أعدّ نسخة أولى من المطلوب واذكر الافتراضات.|依頼内容に沿って初稿を作成し、前提条件を明記してください。
+check|Verificar|Vérifier|Prüfen|Verificar|Проверить|التحقق|検証
+checkGoal|Contrasta el resultado con los requisitos y señala lo que no se pudo verificar.|Comparez le résultat aux exigences et signalez ce qui reste à vérifier.|Gleiche das Ergebnis mit den Anforderungen ab und nenne ungeprüfte Punkte.|Compare o resultado com os requisitos e indique o que não foi verificado.|Сверьте результат с требованиями и отметьте всё, что осталось непроверенным.|قارن النتيجة بالمتطلبات واذكر ما لم يُتحقق منه.|要件に照らして結果を確認し、未検証の項目を報告してください。
+error|Falló la operación. Revisa las rutas y los permisos y vuelve a buscar.|Échec de l’opération. Vérifiez les chemins et les autorisations, puis relancez l’analyse.|Vorgang fehlgeschlagen. Pfade und Berechtigungen prüfen und erneut suchen.|Falha na operação. Confira os caminhos e as permissões e busque de novo.|Операция не удалась. Проверьте пути и права доступа и обновите список.|فشلت العملية. تحقّق من المسارات والأذونات وأعد الفحص.|操作に失敗しました。パスと権限を確認し、再スキャンしてください。
+linkError|Enlace no disponible. Revisa los conflictos, los cambios de archivos y los permisos de enlace.|Lien indisponible. Vérifiez les conflits, les fichiers modifiés et le droit de créer des liens.|Link nicht verfügbar. Prüfe Namenskonflikte, Dateiänderungen und Berechtigungen für Links.|Link indisponível. Verifique conflitos, arquivos alterados e permissões para criar links.|Ссылка недоступна. Проверьте конфликты имён, изменения файлов и право создавать ссылки.|الرابط غير متاح. تحقّق من تعارض الأسماء وتغييرات الملفات وأذونات إنشاء الروابط.|リンクを使えません。名前の競合、ファイルの変更、リンク作成権限を確認してください。
+newFolder|Se creará una carpeta de habilidades.|Un dossier de compétences sera créé.|Ein neuer Skill-Ordner wird erstellt.|Uma pasta de habilidades será criada.|Будет создана папка навыков.|سيُنشأ مجلد مهارات جديد.|スキルフォルダを新しく作成します。
+existing|Se conservan las versiones locales. Revisa los nombres en conflicto.|Les versions locales sont conservées. Vérifiez les conflits de noms.|Lokale Versionen bleiben erhalten. Prüfe die Namenskonflikte.|As versões locais serão mantidas. Confira os nomes em conflito.|Локальные версии сохранятся. Проверьте совпадения имён.|تُحفظ الإصدارات المحلية. راجع الأسماء المتعارضة.|既存のバージョンを保持します。名前の競合を確認してください。
+unavailable|Carpeta no disponible.|Dossier indisponible.|Ordner nicht verfügbar.|Pasta indisponível.|Папка недоступна.|المجلد غير متاح.|フォルダを利用できません。
+hide|Ocultar Taskloom|Masquer Taskloom|Taskloom ausblenden|Ocultar Taskloom|Скрыть Taskloom|إخفاء Taskloom|Taskloom を隠す
+quit|Salir de Taskloom|Quitter Taskloom|Taskloom beenden|Encerrar Taskloom|Выйти из Taskloom|إنهاء Taskloom|Taskloom を終了
+edit|Editar|Édition|Bearbeiten|Editar|Правка|تحرير|編集
+undo|Deshacer|Annuler|Rückgängig|Desfazer|Отменить|تراجع|取り消す
+redo|Rehacer|Rétablir|Wiederholen|Refazer|Повторить|إعادة|やり直す
+cut|Cortar|Couper|Ausschneiden|Recortar|Вырезать|قص|カット
+paste|Pegar|Coller|Einfügen|Colar|Вставить|لصق|ペースト
+selectAll|Seleccionar todo|Tout sélectionner|Alles auswählen|Selecionar tudo|Выбрать всё|تحديد الكل|すべて選択
+window|Ventana|Fenêtre|Fenster|Janela|Окно|نافذة|ウインドウ
+minimize|Minimizar|Réduire|Minimieren|Minimizar|Свернуть|تصغير|最小化
+windowsLink|Windows necesita permiso para crear enlaces simbólicos. El modo de desarrollador puede concederlo.|Windows doit autoriser la création de liens symboliques. Le mode développeur peut le permettre.|Windows benötigt Rechte für symbolische Links. Der Entwicklermodus kann sie gewähren.|O Windows exige permissão para criar links simbólicos. O modo de desenvolvedor pode concedê-la.|Windows требуется разрешение на создание символических ссылок. Его можно получить в режиме разработчика.|يحتاج Windows إلى إذن لإنشاء روابط رمزية. يمكن منح هذا الإذن من خلال وضع المطور.|Windows ではシンボリックリンクの作成権限が必要です。開発者モードで許可できます。
+linkChanged|Se conservarán los enlaces modificados fuera de Taskloom.|Les liens modifiés en dehors de Taskloom seront conservés.|Außerhalb von Taskloom geänderte Links bleiben erhalten.|Links alterados fora do Taskloom serão mantidos.|Ссылки, изменённые вне Taskloom, останутся нетронутыми.|ستظل الروابط المعدّلة خارج Taskloom كما هي.|Taskloom の外で変更されたリンクは保持されます。
+syncBusy|Hay una sincronización en curso. Vuelve a revisar los cambios cuando termine.|Synchronisation en cours. Affichez à nouveau l’aperçu une fois l’opération terminée.|Eine Synchronisierung läuft. Prüfe danach die Vorschau erneut.|Já há uma sincronização em andamento. Confira a prévia quando terminar.|Идёт синхронизация. После её завершения повторите предпросмотр.|تجري المزامنة الآن. أعد المعاينة بعد اكتمالها.|同期中です。完了後にもう一度プレビューしてください。

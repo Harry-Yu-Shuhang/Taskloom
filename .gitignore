@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+*.app/
+*.dmg
+.env*
+*.log
+*.local.*
+*.xcuserdata
+*.xcuserstate
+node_modules/
+Portable/bundle/*
+!Portable/bundle/placeholder.txt
+dist/
+*.local

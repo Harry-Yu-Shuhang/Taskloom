@@ -1,0 +1,1504 @@
+{
+  "en": {
+    "templates": {
+      "research": [
+        "Compare options",
+        "Get a side-by-side comparison and a recommendation backed by sources.",
+        "Compare Obsidian, Joplin and Logseq. I need a notes app that works offline on Mac and Windows and exports to Markdown.",
+        [
+          "compare",
+          "comparison",
+          "product research",
+          "competitive analysis",
+          "pros and cons",
+          "which is better",
+          "choose between",
+          "research",
+          "alternatives"
+        ],
+        [
+          [
+            "Set criteria",
+            "Requirements analyst",
+            "List use cases and options. Separate requirements from preferences and say how to test each one."
+          ],
+          [
+            "Check sources",
+            "Researcher",
+            "Verify each option against primary sources. Record links, dates, limitations and disputed claims."
+          ],
+          [
+            "Compare options",
+            "Evaluator",
+            "Build a table using the same criteria. Flag extra costs, constraints and unknowns."
+          ],
+          [
+            "Recommend",
+            "Decision adviser",
+            "Name a first choice and a fallback. Explain what could change your mind and suggest a quick test."
+          ]
+        ]
+      ],
+      "document": [
+        "Write a proposal",
+        "Turn a rough idea into a proposal with clear acceptance criteria.",
+        "Write a one-page proposal for a two-week trial of a new-hire FAQ in customer support. Allow four hours a week and specify scope, roles and success criteria.",
+        [
+          "proposal",
+          "write a proposal",
+          "feature proposal",
+          "project brief",
+          "pilot plan",
+          "product requirements",
+          "prd",
+          "feature spec",
+          "decision memo"
+        ],
+        [
+          [
+            "Define the need",
+            "Requirements analyst",
+            "Identify the people affected, the decision to make, available resources and what falls outside the pilot."
+          ],
+          [
+            "Draft the plan",
+            "Proposal writer",
+            "Lead with your recommendation. Cover delivery, costs, risks and outstanding decisions."
+          ],
+          [
+            "Assign work",
+            "Project coordinator",
+            "Sequence deliverables, owners, deadlines and dependencies. Check that the work fits the available hours."
+          ],
+          [
+            "Review criteria",
+            "Reviewer",
+            "Provide a test for each goal and flag unconfirmed targets. Deliver a final draft within the requested length."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Meeting notes",
+        "Capture decisions, open questions and follow-ups with owners.",
+        "Write meeting notes from our check-in. We approved 20 trial spots. Alex will deliver the signup form by Thursday. Sam will test it, with no deadline yet. We’ll discuss more spots next week.",
+        [
+          "meeting minutes",
+          "meeting notes",
+          "meeting transcript",
+          "meeting summary",
+          "weekly sync",
+          "action items",
+          "follow-ups",
+          "meeting recap"
+        ],
+        [
+          [
+            "Extract decisions",
+            "Note taker",
+            "Group decisions, reasons and unresolved issues by topic. Point to the relevant lines in the notes."
+          ],
+          [
+            "Track actions",
+            "Coordinator",
+            "List deliverables, owners, deadlines and dependencies. Mark missing commitments as unconfirmed."
+          ],
+          [
+            "Verify notes",
+            "Reviewer",
+            "Check names, figures, dates and decision status against the original. Return the minutes and items to confirm."
+          ]
+        ]
+      ],
+      "data": [
+        "Analyze data",
+        "Check the data, explain metric changes and propose a next step.",
+        "Analyze this funnel. Last week 1,200 people visited, 180 started a trial and 36 paid. This week the counts were 1,500, 195 and 39. Which step should we improve first?",
+        [
+          "data analysis",
+          "analyze this funnel",
+          "analyze data",
+          "analyse data",
+          "conversion rate",
+          "funnel analysis",
+          "trend analysis",
+          "csv",
+          "spreadsheet",
+          "metric changes"
+        ],
+        [
+          [
+            "Check data",
+            "Data reviewer",
+            "Define units, periods and metrics. Check for gaps, duplicates, outliers and periods that are not comparable."
+          ],
+          [
+            "Calculate metrics",
+            "Data analyst",
+            "Show formulas and a comparison table. Separate volume from rate changes and flag assumptions."
+          ],
+          [
+            "Verify findings",
+            "Analytical reviewer",
+            "Recalculate key numbers from the source. Check populations and denominators. Separate observations from hypotheses."
+          ],
+          [
+            "Plan a test",
+            "Business analyst",
+            "Answer the question in one sentence. Add a compact table, limitations and one way to test the explanation."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Scope",
+        "Turn an open question into requirements, preferences and boundaries."
+      ],
+      "tl-evidence": [
+        "Evidence check",
+        "Trace claims to original material, recalculate key figures and flag uncertainty."
+      ],
+      "tl-compare": [
+        "Comparison table",
+        "Compare options consistently, including trade-offs, hidden costs and unknowns."
+      ],
+      "tl-acceptance": [
+        "Acceptance tests",
+        "Give concrete checks, success criteria and next steps for each possible result."
+      ],
+      "tl-proposal": [
+        "Proposal draft",
+        "Write a proposal covering the problem, recommendation, resources and risks."
+      ],
+      "tl-actions": [
+        "Action plan",
+        "Turn commitments into deliverables with owners, deadlines and dependencies."
+      ],
+      "tl-minutes": [
+        "Meeting digest",
+        "Separate decisions, agreed tasks and unresolved topics in meeting notes."
+      ],
+      "tl-data-check": [
+        "Data checks",
+        "Review units, time ranges, coverage and quality before comparing results."
+      ],
+      "tl-metrics": [
+        "Metric breakdown",
+        "Calculate changes, rates and contributions while stating what the data can support."
+      ]
+    }
+  },
+  "es": {
+    "templates": {
+      "research": [
+        "Comparar opciones",
+        "Contrasta alternativas y obtén una recomendación con fuentes.",
+        "Compara Obsidian, Joplin y Logseq. Busco una aplicación de notas para Mac y Windows que funcione sin conexión y permita exportar a Markdown.",
+        [
+          "comparar",
+          "compara",
+          "comparativa",
+          "comparación",
+          "analizar la competencia",
+          "ventajas y desventajas",
+          "alternativas",
+          "cuál elegir",
+          "investigación"
+        ],
+        [
+          [
+            "Fijar criterios",
+            "Analista de necesidades",
+            "Enumera usos y opciones. Distingue requisitos de preferencias e indica cómo comprobar cada criterio."
+          ],
+          [
+            "Verificar fuentes",
+            "Investigador",
+            "Consulta fuentes primarias por opción. Anota enlaces, fechas, límites y afirmaciones sin confirmar."
+          ],
+          [
+            "Contrastar",
+            "Evaluador",
+            "Aplica los mismos criterios en una tabla e identifica costes adicionales, restricciones e incógnitas."
+          ],
+          [
+            "Recomendar",
+            "Asesor de decisiones",
+            "Propón una opción principal y una alternativa. Explica qué cambiaría la elección y plantea una prueba breve."
+          ]
+        ]
+      ],
+      "document": [
+        "Redactar propuesta",
+        "Convierte una idea en un plan con criterios de aceptación.",
+        "Redacta una propuesta de una página para probar durante dos semanas una guía de preguntas frecuentes para nuevos agentes de soporte. Disponemos de cuatro horas semanales. Incluye alcance, reparto y criterios de éxito.",
+        [
+          "propuesta",
+          "propuesta de proyecto",
+          "proyecto piloto",
+          "plan de trabajo",
+          "requisitos de producto",
+          "documento de requisitos",
+          "redactar un plan",
+          "prd"
+        ],
+        [
+          [
+            "Precisar el objetivo",
+            "Analista de necesidades",
+            "Identifica a las personas afectadas, la decisión pendiente, los recursos disponibles y los límites de la prueba."
+          ],
+          [
+            "Redactar el plan",
+            "Redactor",
+            "Abre con la recomendación y su motivo. Explica las fases, los recursos, los riesgos y las decisiones pendientes."
+          ],
+          [
+            "Repartir tareas",
+            "Coordinador del proyecto",
+            "Ordena entregables, responsables, fechas y dependencias. Comprueba que el plan respete las horas disponibles."
+          ],
+          [
+            "Revisar criterios",
+            "Revisor",
+            "Indica cómo verificar cada objetivo, marca las metas pendientes y ajusta el texto a la extensión solicitada."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Acta de reunión",
+        "Resume acuerdos, dudas y tareas con responsables.",
+        "Resume la reunión semanal. Aprobamos 20 plazas de prueba. Ana entregará el formulario el jueves. Luis hará las pruebas, aún sin plazo. La próxima semana decidiremos si ampliamos el cupo.",
+        [
+          "acta de reunión",
+          "acta",
+          "notas de reunión",
+          "reunión semanal",
+          "resumen de reunión",
+          "transcripción de reunión",
+          "acuerdos de la reunión",
+          "tareas pendientes"
+        ],
+        [
+          [
+            "Recoger acuerdos",
+            "Secretario",
+            "Agrupa decisiones, motivos y dudas por tema. Indica en qué parte de las notas aparece cada decisión."
+          ],
+          [
+            "Organizar tareas",
+            "Coordinador",
+            "Detalla entregables, responsables, plazos y dependencias. Marca los compromisos que quedan por confirmar."
+          ],
+          [
+            "Verificar el acta",
+            "Revisor",
+            "Coteja nombres, cifras, plazos y estado de las decisiones con las notas. Entrega el acta y las dudas pendientes."
+          ]
+        ]
+      ],
+      "data": [
+        "Analizar datos",
+        "Comprueba los datos y explica qué cambió y cómo investigarlo.",
+        "Analiza el embudo. La semana pasada hubo 1200 visitantes, 180 pruebas y 36 pagos. Esta semana hubo 1500, 195 y 39. ¿En qué paso conviene centrarse?",
+        [
+          "análisis de datos",
+          "analiza los datos",
+          "tasa de conversión",
+          "embudo",
+          "análisis de tendencias",
+          "hoja de cálculo",
+          "datos estadísticos",
+          "indicadores",
+          "csv"
+        ],
+        [
+          [
+            "Validar datos",
+            "Responsable de calidad",
+            "Define unidades, periodos e indicadores. Revisa vacíos, duplicados, valores atípicos y periodos no comparables."
+          ],
+          [
+            "Calcular métricas",
+            "Analista de datos",
+            "Incluye fórmulas y una tabla comparativa. Separa los cambios de volumen de los de tasa e identifica supuestos."
+          ],
+          [
+            "Verificar resultados",
+            "Revisor de análisis",
+            "Recalcula las cifras clave con los datos originales. Comprueba muestras y denominadores y distingue hechos de hipótesis."
+          ],
+          [
+            "Proponer prueba",
+            "Analista de negocio",
+            "Responde en una frase, añade una tabla breve, señala los límites y sugiere una prueba para validar la explicación."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Alcance",
+        "Define los casos de uso, requisitos, preferencias y límites de la tarea."
+      ],
+      "tl-evidence": [
+        "Verificación",
+        "Rastrea afirmaciones hasta la fuente, recalcula cifras y señala dudas."
+      ],
+      "tl-compare": [
+        "Comparativa",
+        "Compara las opciones con criterios uniformes e identifica restricciones y costes ocultos."
+      ],
+      "tl-acceptance": [
+        "Pruebas de aceptación",
+        "Concreta cómo medir el éxito y qué hacer tras cada posible resultado."
+      ],
+      "tl-proposal": [
+        "Borrador de propuesta",
+        "Plantea el problema, la recomendación, los recursos y los riesgos para facilitar la decisión."
+      ],
+      "tl-actions": [
+        "Plan de acción",
+        "Asigna a cada compromiso un resultado, un responsable, una fecha y sus dependencias."
+      ],
+      "tl-minutes": [
+        "Síntesis de reunión",
+        "Separa los acuerdos, las tareas y las cuestiones pendientes de la reunión."
+      ],
+      "tl-data-check": [
+        "Calidad de datos",
+        "Verifica unidades, fechas, cobertura y calidad antes de comparar."
+      ],
+      "tl-metrics": [
+        "Desglose de métricas",
+        "Calcula cambios, tasas y contribuciones e indica hasta dónde llegan las conclusiones."
+      ]
+    }
+  },
+  "fr": {
+    "templates": {
+      "research": [
+        "Comparer des options",
+        "Obtenez un comparatif et une recommandation étayée par des sources.",
+        "Compare Obsidian, Joplin et Logseq. Je cherche une application de notes qui fonctionne hors ligne sur Mac et Windows et permet un export en Markdown.",
+        [
+          "comparer",
+          "compare",
+          "comparatif",
+          "comparaison",
+          "analyse concurrentielle",
+          "avantages et inconvénients",
+          "lequel choisir",
+          "alternatives",
+          "étude de marché"
+        ],
+        [
+          [
+            "Fixer les critères",
+            "Analyste des besoins",
+            "Précise les usages et les options. Distingue les exigences des préférences et indique comment tester chaque critère."
+          ],
+          [
+            "Vérifier les sources",
+            "Documentaliste",
+            "Consulte les sources primaires pour chaque option. Note les liens, les dates, les limites et les points contestés."
+          ],
+          [
+            "Comparer",
+            "Évaluateur",
+            "Construis un tableau à critères constants et signale les contraintes, les frais supplémentaires et les inconnues."
+          ],
+          [
+            "Recommander",
+            "Conseiller",
+            "Propose un premier choix et une solution de repli. Précise ce qui changerait la décision et suggère un test rapide."
+          ]
+        ]
+      ],
+      "document": [
+        "Rédiger un projet",
+        "Passez d’une idée à une proposition assortie de critères de validation.",
+        "Rédige une note de cadrage d’une page pour tester pendant deux semaines une FAQ destinée aux nouvelles recrues du support. Prévois quatre heures par semaine et précise le périmètre, les rôles et les critères de réussite.",
+        [
+          "proposition de projet",
+          "fiche de cadrage",
+          "projet pilote",
+          "note de cadrage",
+          "cahier des charges",
+          "spécifications",
+          "fiche projet",
+          "prd"
+        ],
+        [
+          [
+            "Cadrer le besoin",
+            "Analyste des besoins",
+            "Précise les personnes concernées, la décision attendue, les ressources disponibles et les limites de l’essai."
+          ],
+          [
+            "Rédiger le plan",
+            "Rédacteur",
+            "Présente la recommandation et sa justification, puis les étapes, les moyens, les risques et les décisions en suspens."
+          ],
+          [
+            "Répartir le travail",
+            "Chef de projet",
+            "Ordonne les livrables, les rôles, les délais et les dépendances. Vérifie que la charge respecte le temps disponible."
+          ],
+          [
+            "Valider le projet",
+            "Relecteur",
+            "Définis un test par objectif, signale les cibles à confirmer et livre une version respectant la longueur demandée."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Compte rendu",
+        "Distinguez les décisions, les questions ouvertes et les actions attribuées.",
+        "Résume la réunion. Nous avons validé 20 places d’essai. Léa fournira le formulaire jeudi. Sam le testera, sans date convenue. Nous reparlerons du nombre de places la semaine prochaine.",
+        [
+          "compte rendu",
+          "compte-rendu",
+          "procès-verbal",
+          "réunion",
+          "notes de réunion",
+          "suivi de réunion",
+          "réunion hebdomadaire",
+          "relevé de décisions"
+        ],
+        [
+          [
+            "Relever les décisions",
+            "Secrétaire de séance",
+            "Classe les décisions, leurs motifs et les sujets ouverts par thème. Indique les passages des notes qui les confirment."
+          ],
+          [
+            "Répartir les actions",
+            "Coordinateur",
+            "Liste les livrables, responsables, échéances et dépendances. Signale les engagements à confirmer."
+          ],
+          [
+            "Relire le compte rendu",
+            "Relecteur",
+            "Vérifie noms, chiffres, dates et statut des décisions dans les notes. Fournis le compte rendu et les points à éclaircir."
+          ]
+        ]
+      ],
+      "data": [
+        "Analyser des données",
+        "Vérifiez les chiffres, décomposez les évolutions et proposez un test.",
+        "Analyse le parcours de conversion. La semaine dernière, 1 200 visiteurs, 180 essais et 36 paiements. Cette semaine, 1 500, 195 et 39. Quelle étape améliorer en priorité ?",
+        [
+          "analyse de données",
+          "analyse des données",
+          "analyse le parcours",
+          "taux de conversion",
+          "entonnoir",
+          "analyse de tendance",
+          "indicateurs",
+          "tableur",
+          "csv"
+        ],
+        [
+          [
+            "Contrôler les données",
+            "Responsable qualité",
+            "Définis unités, périodes et indicateurs. Repère les lacunes, doublons, valeurs atypiques et périodes non comparables."
+          ],
+          [
+            "Calculer les indicateurs",
+            "Analyste de données",
+            "Fournis les formules et un tableau comparatif. Sépare les variations de volume et de taux et précise les hypothèses."
+          ],
+          [
+            "Valider les résultats",
+            "Analyste chargé de la revue",
+            "Recalcule les chiffres clés depuis la source. Vérifie échantillons et dénominateurs. Distingue les faits des hypothèses."
+          ],
+          [
+            "Préparer un test",
+            "Analyste métier",
+            "Réponds en une phrase. Ajoute un tableau court, les limites de l’analyse et un test pour vérifier l’explication."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Cadrage",
+        "Préciser les usages, les exigences, les préférences et les limites de la demande."
+      ],
+      "tl-evidence": [
+        "Vérification",
+        "Retrouver les sources des affirmations, refaire les calculs et signaler les incertitudes."
+      ],
+      "tl-compare": [
+        "Comparatif",
+        "Évaluer chaque option selon les mêmes critères et relever les coûts cachés et les limites."
+      ],
+      "tl-acceptance": [
+        "Tests de validation",
+        "Définir les critères de réussite, les tests et la suite à donner à chaque résultat."
+      ],
+      "tl-proposal": [
+        "Note de projet",
+        "Présenter le problème, la recommandation, les moyens et les risques pour guider la décision."
+      ],
+      "tl-actions": [
+        "Plan d’action",
+        "Associer à chaque engagement un livrable, un responsable, une échéance et des dépendances."
+      ],
+      "tl-minutes": [
+        "Synthèse de réunion",
+        "Distinguer les décisions, les tâches convenues et les questions encore ouvertes."
+      ],
+      "tl-data-check": [
+        "Qualité des données",
+        "Vérifier unités, périodes, couverture et qualité des données avant la comparaison."
+      ],
+      "tl-metrics": [
+        "Analyse des indicateurs",
+        "Calculer les écarts, les taux et les contributions en précisant les limites des résultats."
+      ]
+    }
+  },
+  "de": {
+    "templates": {
+      "research": [
+        "Optionen vergleichen",
+        "Vergleiche Alternativen anhand einheitlicher Kriterien und erhalte eine belegte Empfehlung.",
+        "Vergleiche Obsidian, Joplin und Logseq. Ich suche eine Notiz-App, die auf Mac und Windows offline funktioniert und Markdown exportiert.",
+        [
+          "vergleichen",
+          "vergleiche",
+          "vergleich",
+          "gegenüberstellen",
+          "vor- und nachteile",
+          "alternativen",
+          "welches produkt",
+          "marktanalyse",
+          "wettbewerbsanalyse"
+        ],
+        [
+          [
+            "Kriterien festlegen",
+            "Bedarfsanalyse",
+            "Erfasse Anwendungsfälle und Optionen. Trenne Pflichtkriterien von Wünschen und gib für jedes Kriterium einen Test an."
+          ],
+          [
+            "Quellen prüfen",
+            "Recherche",
+            "Prüfe jede Option anhand von Primärquellen. Notiere Links, Datum, Einschränkungen und offene Widersprüche."
+          ],
+          [
+            "Abwägen",
+            "Bewertung",
+            "Vergleiche alle Optionen in einer Tabelle. Kennzeichne Zusatzkosten, Grenzen und fehlende Angaben."
+          ],
+          [
+            "Empfehlung geben",
+            "Entscheidungsberatung",
+            "Nenne die erste Wahl und eine Alternative. Erkläre, was die Entscheidung ändern würde, und schlage einen kurzen Test vor."
+          ]
+        ]
+      ],
+      "document": [
+        "Projektvorschlag",
+        "Erstelle aus einer Idee eine Entscheidungsvorlage mit Abnahmekriterien.",
+        "Verfasse einen einseitigen Projektvorschlag für einen zweiwöchigen Test einer FAQ für neue Supportkräfte. Pro Woche stehen vier Stunden zur Verfügung. Beschreibe Umfang, Rollen und Erfolgskriterien.",
+        [
+          "projektvorschlag",
+          "projektkonzept",
+          "projektantrag",
+          "konzept erstellen",
+          "pilotprojekt",
+          "entscheidungsvorlage",
+          "anforderungen",
+          "pflichtenheft",
+          "prd"
+        ],
+        [
+          [
+            "Bedarf klären",
+            "Anforderungsanalyse",
+            "Beschreibe, wer betroffen ist, welche Entscheidung ansteht, welche Mittel verfügbar sind und wo die Grenzen liegen."
+          ],
+          [
+            "Entwurf schreiben",
+            "Redaktion",
+            "Beginne mit Empfehlung und Begründung. Erläutere Vorgehen, Ressourcen, Risiken und offene Entscheidungen."
+          ],
+          [
+            "Arbeit aufteilen",
+            "Projektleitung",
+            "Ordne Ergebnisse, Rollen, Fristen und Abhängigkeiten zeitlich ein. Prüfe, ob der Aufwand ins Zeitbudget passt."
+          ],
+          [
+            "Abnahme planen",
+            "Qualitätsprüfung",
+            "Lege für jedes Ziel ein Prüfverfahren fest. Markiere offene Zielwerte und halte die verlangte Länge ein."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Besprechungsprotokoll",
+        "Halte Beschlüsse, offene Fragen und Aufgaben mit Zuständigkeiten fest.",
+        "Fasse die Teamsitzung zusammen. Wir haben 20 Testplätze beschlossen. Kim liefert das Anmeldeformular bis Donnerstag. Alex testet es, eine Frist fehlt noch. Nächste Woche beraten wir über weitere Plätze.",
+        [
+          "protokoll",
+          "besprechung",
+          "besprechungsprotokoll",
+          "sitzungsprotokoll",
+          "meetings zusammenfassen",
+          "teamsitzung",
+          "gesprächsnotizen",
+          "beschlüsse"
+        ],
+        [
+          [
+            "Beschlüsse erfassen",
+            "Protokollführung",
+            "Gliedere Entscheidungen, Gründe und offene Themen nach Tagesordnungspunkt. Verweise auf die jeweiligen Notizen."
+          ],
+          [
+            "Aufgaben ordnen",
+            "Koordination",
+            "Nenne Ergebnisse, Verantwortliche, Termine und Abhängigkeiten. Markiere fehlende Zusagen als offen."
+          ],
+          [
+            "Protokoll prüfen",
+            "Redaktion",
+            "Gleiche Namen, Zahlen, Termine und Beschlüsse mit den Notizen ab. Liefere das Protokoll und die offenen Fragen."
+          ]
+        ]
+      ],
+      "data": [
+        "Datenanalyse",
+        "Prüfe die Daten, erkläre Veränderungen und plane den nächsten Test.",
+        "Analysiere den Verkaufstrichter. Letzte Woche gab es 1.200 Besucher, 180 Testnutzer und 36 Käufer, diese Woche 1.500, 195 und 39. Welche Stufe sollten wir zuerst verbessern?",
+        [
+          "datenanalyse",
+          "daten auswerten",
+          "kennzahlen",
+          "konversionsrate",
+          "konvertierungsrate",
+          "verkaufstrichter",
+          "trendanalyse",
+          "tabellenanalyse",
+          "csv"
+        ],
+        [
+          [
+            "Daten prüfen",
+            "Datenqualität",
+            "Definiere Einheiten, Zeiträume und Kennzahlen. Suche nach Lücken, Duplikaten, Ausreißern und nicht vergleichbaren Zeiträumen."
+          ],
+          [
+            "Kennzahlen berechnen",
+            "Datenanalyse",
+            "Zeige Formeln und eine Vergleichstabelle. Trenne Mengenänderungen von veränderten Quoten und benenne Annahmen."
+          ],
+          [
+            "Ergebnisse prüfen",
+            "Gegenprüfung",
+            "Berechne die Schlüsselwerte direkt aus den Quelldaten neu. Prüfe Stichproben und Nenner. Trenne Befunde von Hypothesen."
+          ],
+          [
+            "Test entwerfen",
+            "Fachanalyse",
+            "Antworte in einem Satz. Ergänze eine kurze Tabelle, Grenzen der Aussage und einen Test für die Erklärung."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Auftrag klären",
+        "Anwendungsfälle, Anforderungen, Wünsche und Grenzen einer Aufgabe erfassen."
+      ],
+      "tl-evidence": [
+        "Quellenprüfung",
+        "Aussagen bis zur Quelle verfolgen, Zahlen nachrechnen und Unsicherheiten markieren."
+      ],
+      "tl-compare": [
+        "Vergleichstabelle",
+        "Optionen nach denselben Kriterien vergleichen und versteckte Kosten und Einschränkungen aufzeigen."
+      ],
+      "tl-acceptance": [
+        "Abnahmetests",
+        "Prüfschritte, Erfolgskriterien und Folgeschritte für jedes Ergebnis definieren."
+      ],
+      "tl-proposal": [
+        "Projektentwurf",
+        "Problem, Empfehlung, Ressourcen und Risiken als Entscheidungsvorlage formulieren."
+      ],
+      "tl-actions": [
+        "Aufgabenplan",
+        "Zusagen in Ergebnisse mit Zuständigkeiten, Terminen und Abhängigkeiten übersetzen."
+      ],
+      "tl-minutes": [
+        "Kurzprotokoll",
+        "Beschlüsse, vereinbarte Aufgaben und offene Fragen aus Besprechungen trennen."
+      ],
+      "tl-data-check": [
+        "Datenprüfung",
+        "Einheiten, Zeiträume, Abdeckung und Qualität vor dem Vergleich überprüfen."
+      ],
+      "tl-metrics": [
+        "Kennzahlenanalyse",
+        "Änderungen, Quoten und Beiträge berechnen und die Aussagegrenzen benennen."
+      ]
+    }
+  },
+  "pt": {
+    "templates": {
+      "research": [
+        "Comparar opções",
+        "Compare alternativas e receba uma recomendação com fontes.",
+        "Compare Obsidian, Joplin e Logseq. Preciso de um aplicativo de notas que funcione offline no Mac e no Windows e exporte para Markdown.",
+        [
+          "comparar",
+          "compare",
+          "comparação",
+          "comparativo",
+          "análise da concorrência",
+          "prós e contras",
+          "alternativas",
+          "qual escolher",
+          "pesquisa de mercado"
+        ],
+        [
+          [
+            "Definir critérios",
+            "Analista de requisitos",
+            "Liste os usos e as opções. Separe os requisitos obrigatórios das preferências e indique como testar cada item."
+          ],
+          [
+            "Verificar fontes",
+            "Pesquisador",
+            "Consulte fontes primárias para cada opção. Registre links, datas, restrições e informações que ainda precisam de confirmação."
+          ],
+          [
+            "Comparar opções",
+            "Avaliador",
+            "Monte uma tabela com critérios comuns. Destaque custos adicionais, limitações e informações ausentes."
+          ],
+          [
+            "Recomendar",
+            "Consultor",
+            "Indique a primeira escolha e uma alternativa. Explique o que mudaria a decisão e sugira um teste simples."
+          ]
+        ]
+      ],
+      "document": [
+        "Redigir proposta",
+        "Transforme uma ideia em um plano com critérios de aceitação.",
+        "Escreva uma proposta de uma página para testar por duas semanas um guia de dúvidas frequentes para novos atendentes. Temos quatro horas por semana. Inclua escopo, responsabilidades e critérios de sucesso.",
+        [
+          "proposta",
+          "proposta de trabalho",
+          "projeto piloto",
+          "plano de trabalho",
+          "documento de requisitos",
+          "requisitos do produto",
+          "proposta de projeto",
+          "prd"
+        ],
+        [
+          [
+            "Definir escopo",
+            "Analista de requisitos",
+            "Identifique as pessoas afetadas, a decisão necessária, os recursos disponíveis e os limites do teste."
+          ],
+          [
+            "Redigir o plano",
+            "Redator",
+            "Apresente a recomendação e a justificativa. Descreva as etapas, os recursos, os riscos e as decisões pendentes."
+          ],
+          [
+            "Dividir o trabalho",
+            "Coordenador de projeto",
+            "Ordene entregas, responsáveis, prazos e dependências. Verifique se o trabalho cabe nas horas disponíveis."
+          ],
+          [
+            "Validar a proposta",
+            "Revisor",
+            "Defina um teste por objetivo. Sinalize as metas a confirmar e ajuste a versão final à extensão pedida."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Ata de reunião",
+        "Reúna decisões, pendências e tarefas com responsáveis.",
+        "Resuma a reunião semanal. Aprovamos 20 vagas de teste. Ana entregará o formulário até quinta. Luís fará os testes, ainda sem prazo. Voltaremos a discutir o número de vagas na próxima semana.",
+        [
+          "ata de reunião",
+          "ata da reunião",
+          "reunião semanal",
+          "resumo da reunião",
+          "notas de reunião",
+          "transcrição da reunião",
+          "ações da reunião",
+          "pendências da reunião"
+        ],
+        [
+          [
+            "Registrar decisões",
+            "Relator",
+            "Agrupe decisões, motivos e pontos em aberto por assunto. Indique os trechos correspondentes das notas."
+          ],
+          [
+            "Organizar ações",
+            "Coordenador",
+            "Liste entregas, responsáveis, prazos e dependências. Sinalize compromissos que precisam de confirmação."
+          ],
+          [
+            "Conferir a ata",
+            "Revisor",
+            "Confira nomes, números, prazos e decisões nas notas originais. Entregue a ata e os pontos a esclarecer."
+          ]
+        ]
+      ],
+      "data": [
+        "Analisar dados",
+        "Verifique os dados, explique as mudanças e proponha um teste.",
+        "Analise o funil. Na semana passada tivemos 1.200 visitantes, 180 usuários em teste e 36 pagantes. Nesta semana foram 1.500, 195 e 39. Qual etapa devemos melhorar primeiro?",
+        [
+          "análise de dados",
+          "analise os dados",
+          "analise o funil",
+          "taxa de conversão",
+          "funil de vendas",
+          "análise de tendências",
+          "planilha",
+          "indicadores",
+          "csv"
+        ],
+        [
+          [
+            "Verificar dados",
+            "Analista de qualidade",
+            "Defina unidades, períodos e indicadores. Verifique lacunas, duplicatas, valores atípicos e períodos incompatíveis."
+          ],
+          [
+            "Calcular métricas",
+            "Analista de dados",
+            "Mostre fórmulas e uma tabela comparativa. Diferencie variações de volume e de taxa e explicite as premissas."
+          ],
+          [
+            "Validar resultados",
+            "Revisor de análise",
+            "Refaça os cálculos com os dados originais. Verifique amostras e denominadores. Separe observações de hipóteses."
+          ],
+          [
+            "Planejar um teste",
+            "Analista de negócios",
+            "Responda em uma frase. Inclua uma tabela curta, as limitações e uma ação para testar a explicação."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Escopo",
+        "Defina os usos, requisitos, preferências e limites da tarefa."
+      ],
+      "tl-evidence": [
+        "Verificação",
+        "Confira as fontes, refaça os cálculos e sinalize o que ainda precisa ser verificado."
+      ],
+      "tl-compare": [
+        "Comparativo",
+        "Use critérios comuns para identificar restrições, custos ocultos e pontos de dúvida."
+      ],
+      "tl-acceptance": [
+        "Testes de aceitação",
+        "Defina verificações, critérios de sucesso e ações para cada resultado possível."
+      ],
+      "tl-proposal": [
+        "Rascunho de proposta",
+        "Apresente o problema, a recomendação, os recursos e os riscos para orientar a decisão."
+      ],
+      "tl-actions": [
+        "Plano de ação",
+        "Associe a cada compromisso uma entrega, um responsável, um prazo e suas dependências."
+      ],
+      "tl-minutes": [
+        "Síntese da reunião",
+        "Separe as decisões, as ações acordadas e os assuntos ainda em aberto."
+      ],
+      "tl-data-check": [
+        "Qualidade dos dados",
+        "Confira unidades, períodos, cobertura e qualidade antes da comparação."
+      ],
+      "tl-metrics": [
+        "Análise de métricas",
+        "Calcule variações, taxas e contribuições e indique os limites da análise."
+      ]
+    }
+  },
+  "ru": {
+    "templates": {
+      "research": [
+        "Сравнение вариантов",
+        "Сопоставьте варианты по единым критериям и получите рекомендацию со ссылками.",
+        "Сравни Obsidian, Joplin и Logseq. Мне нужно приложение для заметок, которое работает без интернета на Mac и Windows и экспортирует данные в Markdown.",
+        [
+          "сравни",
+          "сравнение",
+          "сравнить",
+          "сопоставь",
+          "анализ конкурентов",
+          "плюсы и минусы",
+          "что выбрать",
+          "обзор рынка",
+          "альтернативы"
+        ],
+        [
+          [
+            "Задать критерии",
+            "Аналитик требований",
+            "Перечисли сценарии и варианты. Отдели обязательные условия от пожеланий и предложи способ проверки каждого пункта."
+          ],
+          [
+            "Проверить источники",
+            "Исследователь",
+            "Изучи первоисточники для каждого варианта. Укажи ссылки, даты, ограничения и спорные утверждения."
+          ],
+          [
+            "Сопоставить",
+            "Эксперт",
+            "Сведи варианты в таблицу с одинаковыми критериями. Отметь скрытые затраты, ограничения и пробелы в данных."
+          ],
+          [
+            "Дать рекомендацию",
+            "Консультант",
+            "Предложи основной и запасной варианты. Объясни, что может изменить выбор, и предложи быструю проверку."
+          ]
+        ]
+      ],
+      "document": [
+        "Проектный план",
+        "Превратите идею в предложение с критериями приёмки.",
+        "Подготовь проектное предложение на одну страницу для двухнедельного тестирования справочника для новых сотрудников поддержки. Доступно четыре часа в неделю. Укажи объём работ, роли и критерии успеха.",
+        [
+          "проектный план",
+          "предложение по проекту",
+          "пилотный проект",
+          "техническое задание",
+          "требования к продукту",
+          "проектное предложение",
+          "prd"
+        ],
+        [
+          [
+            "Уточнить задачу",
+            "Аналитик требований",
+            "Уточни, кого касается проблема, что нужно решить, какие ресурсы есть и что выходит за рамки теста."
+          ],
+          [
+            "Написать план",
+            "Автор проекта",
+            "Сначала приведи рекомендацию и её обоснование. Опиши этапы, затраты, риски и вопросы для согласования."
+          ],
+          [
+            "Распределить работу",
+            "Координатор",
+            "Для каждого этапа укажи результат, ответственных, сроки и зависимости. Проверь, хватит ли отведённого времени."
+          ],
+          [
+            "Проверить план",
+            "Рецензент",
+            "Предложи проверку для каждой цели. Отметь несогласованные показатели и уложи итоговый текст в заданный объём."
+          ]
+        ]
+      ],
+      "meeting": [
+        "Итоги встречи",
+        "Зафиксируйте решения, открытые вопросы и поручения с ответственными.",
+        "Подведи итоги планёрки. Утвердили 20 мест для тестирования. Анна подготовит форму к четвергу. Иван проверит её, срок ещё не назначили. Число мест пересмотрим на следующей неделе.",
+        [
+          "итоги встречи",
+          "протокол встречи",
+          "протокол совещания",
+          "итоги планёрки",
+          "итоги планерки",
+          "заметки встречи",
+          "стенограмма встречи",
+          "итоги совещания"
+        ],
+        [
+          [
+            "Собрать решения",
+            "Секретарь",
+            "Сгруппируй решения, доводы и открытые вопросы по темам. Укажи соответствующие фрагменты записей."
+          ],
+          [
+            "Разобрать поручения",
+            "Координатор",
+            "Перечисли результаты, ответственных, сроки и зависимости. Отметь, какие договорённости требуют уточнения."
+          ],
+          [
+            "Проверить протокол",
+            "Редактор",
+            "Сверь имена, числа, сроки и статус решений с исходными записями. Подготовь протокол и список вопросов для уточнения."
+          ]
+        ]
+      ],
+      "data": [
+        "Анализ данных",
+        "Проверьте данные, объясните динамику показателей и наметьте проверку.",
+        "Проанализируй воронку. За прошлую неделю было 1200 посетителей, 180 пробных регистраций и 36 оплат. За эту неделю — 1500, 195 и 39. Какой этап улучшать первым?",
+        [
+          "анализ данных",
+          "проанализируй данные",
+          "воронка",
+          "воронку",
+          "конверсия",
+          "динамика показателей",
+          "статистика",
+          "таблица",
+          "csv"
+        ],
+        [
+          [
+            "Проверить данные",
+            "Специалист по качеству",
+            "Уточни единицы, периоды и определения показателей. Найди пропуски, дубли, выбросы и несопоставимые периоды."
+          ],
+          [
+            "Рассчитать показатели",
+            "Аналитик данных",
+            "Приведи формулы и сравнительную таблицу. Раздели изменения объёма и долей. Перечисли допущения."
+          ],
+          [
+            "Перепроверить выводы",
+            "Рецензент",
+            "Пересчитай главные показатели по исходным данным. Проверь выборки и знаменатели. Отдели наблюдения от гипотез."
+          ],
+          [
+            "Предложить проверку",
+            "Бизнес-аналитик",
+            "Ответь одним предложением. Добавь краткую таблицу, ограничения и способ проверить предложенное объяснение."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "Границы задачи",
+        "Определить сценарии, требования, предпочтения и границы задачи."
+      ],
+      "tl-evidence": [
+        "Проверка источников",
+        "Сверить утверждения с источниками, пересчитать показатели и отметить пробелы."
+      ],
+      "tl-compare": [
+        "Таблица сравнения",
+        "Сравнить варианты по единым критериям с учётом ограничений и скрытых затрат."
+      ],
+      "tl-acceptance": [
+        "Критерии приёмки",
+        "Описать проверки, признаки успеха и действия при разных результатах."
+      ],
+      "tl-proposal": [
+        "Проект предложения",
+        "Изложить проблему, рекомендацию, ресурсы и риски для принятия решения."
+      ],
+      "tl-actions": [
+        "План действий",
+        "Указать результат, исполнителя, срок и зависимости для каждой задачи."
+      ],
+      "tl-minutes": [
+        "Сводка встречи",
+        "Выделить решения, согласованные задачи и открытые вопросы по записям встречи."
+      ],
+      "tl-data-check": [
+        "Качество данных",
+        "Проверить единицы, периоды, охват и качество данных перед сравнением."
+      ],
+      "tl-metrics": [
+        "Разбор показателей",
+        "Рассчитать изменения, доли и вклад отдельных факторов и определить пределы выводов."
+      ]
+    }
+  },
+  "ar": {
+    "templates": {
+      "research": [
+        "مقارنة الخيارات",
+        "قارن البدائل بمعايير موحدة واحصل على توصية موثقة بالمصادر.",
+        "قارن بين Obsidian وJoplin وLogseq. أحتاج إلى تطبيق ملاحظات يعمل دون إنترنت على Mac وWindows ويتيح التصدير بصيغة Markdown.",
+        [
+          "قارن",
+          "مقارنة",
+          "المقارنة",
+          "تحليل المنافسين",
+          "مزايا وعيوب",
+          "أيهما أفضل",
+          "دراسة السوق",
+          "البدائل",
+          "أيها أختار"
+        ],
+        [
+          [
+            "تحديد المعايير",
+            "محلل المتطلبات",
+            "حدد حالات الاستخدام والخيارات المتاحة. افصل بين الشروط الأساسية والتفضيلات واقترح طريقة لاختبار كل معيار."
+          ],
+          [
+            "فحص المصادر",
+            "باحث",
+            "تحقق من كل خيار بالرجوع إلى المصادر الأصلية. سجل الروابط والتواريخ والقيود والمعلومات المختلف عليها."
+          ],
+          [
+            "موازنة الخيارات",
+            "مختص بالتقييم",
+            "ضع الخيارات في جدول بمعايير موحدة. وضح التكاليف الإضافية والقيود والجوانب التي تنقصها معلومات."
+          ],
+          [
+            "تقديم التوصية",
+            "مستشار",
+            "اقترح خيارًا أول وبديلًا. وضح ما قد يغير القرار واقترح اختبارًا سريعًا للتحقق."
+          ]
+        ]
+      ],
+      "document": [
+        "إعداد مقترح",
+        "حوّل الفكرة إلى خطة قابلة للمراجعة بمعايير قبول واضحة.",
+        "اكتب مقترحًا من صفحة واحدة لتجربة دليل أسئلة شائعة للموظفين الجدد في فريق الدعم لمدة أسبوعين. لدينا أربع ساعات أسبوعيًا. حدد النطاق والأدوار ومعايير النجاح.",
+        [
+          "مقترح",
+          "خطة مشروع",
+          "خطة المشروع",
+          "مشروع تجريبي",
+          "خطة العمل",
+          "وثيقة المتطلبات",
+          "متطلبات المنتج",
+          "إعداد خطة"
+        ],
+        [
+          [
+            "تحديد الحاجة",
+            "محلل المتطلبات",
+            "بيّن من يواجه المشكلة والقرار المطلوب والموارد المتاحة وحدود التجربة."
+          ],
+          [
+            "صياغة الخطة",
+            "كاتب المقترح",
+            "ابدأ بالتوصية وأسبابها ثم اشرح مراحل العمل والموارد والمخاطر والقرارات المعلقة."
+          ],
+          [
+            "توزيع العمل",
+            "منسق المشروع",
+            "رتّب المخرجات والمسؤوليات والمواعيد حسب ترابط المهام. تحقق من كفاية الساعات المتاحة."
+          ],
+          [
+            "مراجعة القبول",
+            "مراجع",
+            "اقترح اختبارًا لكل هدف وحدد المؤشرات التي تحتاج إلى تأكيد. قدم الصيغة النهائية ضمن الطول المطلوب."
+          ]
+        ]
+      ],
+      "meeting": [
+        "محضر الاجتماع",
+        "وثّق القرارات والأسئلة المفتوحة والمهام والمسؤولين عنها.",
+        "لخّص اجتماعنا الأسبوعي. أقررنا 20 مقعدًا للتجربة. ستسلّم ليلى استمارة التسجيل بحلول الخميس، وسيتولى سامي اختبارها دون موعد محدد بعد. سنناقش زيادة المقاعد الأسبوع المقبل.",
+        [
+          "محضر اجتماع",
+          "محضر الاجتماع",
+          "اجتماعنا",
+          "ملخص الاجتماع",
+          "الاجتماع الأسبوعي",
+          "ملاحظات الاجتماع",
+          "متابعة الاجتماع",
+          "تسجيل الاجتماع",
+          "قرارات الاجتماع"
+        ],
+        [
+          [
+            "توثيق القرارات",
+            "مقرر الاجتماع",
+            "رتب القرارات وأسبابها والأسئلة المفتوحة حسب الموضوع وحدد موضع كل قرار في الملاحظات."
+          ],
+          [
+            "تنظيم المهام",
+            "منسق المتابعة",
+            "اذكر مخرجات كل مهمة والمسؤول عنها وموعدها وما تعتمد عليه. حدد الالتزامات التي تحتاج إلى تأكيد."
+          ],
+          [
+            "تدقيق المحضر",
+            "مراجع",
+            "طابق الأسماء والأرقام والمواعيد وحالة القرارات مع السجل الأصلي. سلّم المحضر وقائمة النقاط المطلوب تأكيدها."
+          ]
+        ]
+      ],
+      "data": [
+        "تحليل البيانات",
+        "تحقق من البيانات وفسّر تغير المؤشرات واقترح الخطوة التالية.",
+        "حلّل مسار التحويل. في الأسبوع الماضي كان لدينا 1200 زائر و180 مستخدمًا للتجربة و36 مشتركًا دفعوا. هذا الأسبوع بلغت الأعداد 1500 و195 و39 على التوالي. أي مرحلة نحسّن أولًا؟",
+        [
+          "تحليل البيانات",
+          "حلل البيانات",
+          "حلّل البيانات",
+          "معدل التحويل",
+          "مسار التحويل",
+          "تحليل الاتجاهات",
+          "المؤشرات",
+          "جدول البيانات",
+          "csv"
+        ],
+        [
+          [
+            "فحص البيانات",
+            "مسؤول جودة البيانات",
+            "حدد الوحدات والفترات وتعريفات المؤشرات. ابحث عن النقص والتكرار والقيم الشاذة والفترات غير القابلة للمقارنة."
+          ],
+          [
+            "حساب المؤشرات",
+            "محلل بيانات",
+            "اعرض المعادلات وجدول المقارنة. افصل تغير الأعداد عن تغير النسب وحدد الافتراضات."
+          ],
+          [
+            "تدقيق النتائج",
+            "مراجع التحليل",
+            "أعد حساب النتائج الرئيسية من المصدر. تحقق من العينات ومقامات النسب وميّز الملاحظات عن الفرضيات."
+          ],
+          [
+            "تصميم اختبار",
+            "محلل أعمال",
+            "أجب بجملة واحدة وأضف جدولًا موجزًا وحدود التحليل وخطوة لاختبار التفسير المقترح."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "نطاق المهمة",
+        "تحديد حالات الاستخدام والمتطلبات والتفضيلات وحدود المهمة."
+      ],
+      "tl-evidence": [
+        "تدقيق الأدلة",
+        "مراجعة الادعاءات في مصادرها وإعادة الحساب وتحديد ما لم يتأكد بعد."
+      ],
+      "tl-compare": [
+        "جدول المقارنة",
+        "مقارنة الخيارات بمعايير موحدة وإبراز القيود والتكاليف الخفية."
+      ],
+      "tl-acceptance": [
+        "اختبارات القبول",
+        "تحديد خطوات التحقق ومعايير النجاح والخطوة التالية لكل نتيجة محتملة."
+      ],
+      "tl-proposal": [
+        "مسودة المقترح",
+        "عرض المشكلة والتوصية والموارد والمخاطر لدعم القرار."
+      ],
+      "tl-actions": [
+        "خطة العمل",
+        "تحديد المخرجات والمسؤولين والمواعيد والعلاقات بين المهام."
+      ],
+      "tl-minutes": [
+        "خلاصة الاجتماع",
+        "فصل القرارات والمهام المتفق عليها عن الأسئلة المفتوحة."
+      ],
+      "tl-data-check": [
+        "جودة البيانات",
+        "مراجعة الوحدات والفترات والتغطية والجودة قبل المقارنة."
+      ],
+      "tl-metrics": [
+        "تحليل المؤشرات",
+        "حساب التغيرات والنسب والمساهمات وتوضيح حدود الاستنتاجات."
+      ]
+    }
+  },
+  "ja": {
+    "templates": {
+      "research": [
+        "調査・比較",
+        "候補を同じ基準で比べ、出典を添えておすすめを示します。",
+        "Obsidian、Joplin、Logseq を比較してください。Mac と Windows でオフライン利用でき、Markdown に書き出しやすいノートアプリを探しています。",
+        [
+          "比較",
+          "調査",
+          "競合分析",
+          "市場調査",
+          "選定",
+          "選び方",
+          "どれがおすすめ",
+          "メリットとデメリット",
+          "違いを調べ"
+        ],
+        [
+          [
+            "基準を決める",
+            "要件担当",
+            "利用場面と候補を整理し、必須条件と希望条件に分けて、それぞれの確認方法を示します。"
+          ],
+          [
+            "出典を確認",
+            "調査担当",
+            "候補別に一次資料を確認し、リンク、日付、適用条件、食い違いがある情報を記録します。"
+          ],
+          [
+            "候補を比較",
+            "評価担当",
+            "同じ基準で比較表を作り、各候補の制約、追加費用、未確認の項目を明示します。"
+          ],
+          [
+            "結論を提示",
+            "選定担当",
+            "第一候補と次の候補を挙げ、どんな条件で選択が変わるかと、短時間で試せる検証方法を示します。"
+          ]
+        ]
+      ],
+      "document": [
+        "企画書作成",
+        "アイデアを具体的な計画と合否基準に落とし込みます。",
+        "サポート部門の新人向け FAQ を 2 週間試す企画書を 1 ページにまとめてください。週 4 時間以内で、対象範囲、分担、評価方法を示してください。",
+        [
+          "企画書",
+          "提案書",
+          "試行計画",
+          "プロジェクト計画",
+          "要件定義",
+          "製品要件",
+          "仕様書",
+          "稟議書",
+          "prd"
+        ],
+        [
+          [
+            "要件を整理",
+            "要件担当",
+            "誰が何に困っているか、承認者に何を決めてほしいか、使える資源と対象外の範囲を整理します。"
+          ],
+          [
+            "計画を起草",
+            "企画担当",
+            "提案と理由を冒頭に置き、手順、必要な工数、主なリスク、判断が必要な事項をまとめます。"
+          ],
+          [
+            "分担を決める",
+            "進行担当",
+            "成果物、担当、期限、前提となる作業を順番に並べ、工数が上限に収まるか確認します。"
+          ],
+          [
+            "基準を点検",
+            "レビュー担当",
+            "目標ごとに検証方法を定め、要確認の目標値を示し、指定の分量に収めた最終稿を作成します。"
+          ]
+        ]
+      ],
+      "meeting": [
+        "議事録作成",
+        "決定事項、保留事項、担当者別の対応を整理します。",
+        "定例会のメモを議事録にしてください。先行利用は 20 人で決定。木曜までに林さんが申込フォームを作成。テストは田中さんが担当し、期限は未定。増員は来週再検討します。",
+        [
+          "議事録",
+          "会議メモ",
+          "会議の要約",
+          "会議を要約",
+          "会議の文字起こし",
+          "定例会",
+          "決定事項",
+          "アクション項目",
+          "議事メモ"
+        ],
+        [
+          [
+            "決定事項を抽出",
+            "記録担当",
+            "議題別に決定事項、理由、保留事項を分け、原文の該当箇所をたどれるようにします。"
+          ],
+          [
+            "対応を整理",
+            "進行担当",
+            "成果物、担当者、期限、前提条件を一覧にし、合意が読み取れない箇所は要確認とします。"
+          ],
+          [
+            "議事録を照合",
+            "確認担当",
+            "氏名、数字、期限、決定の有無を原文と照合し、議事録と要確認事項を提出します。"
+          ]
+        ]
+      ],
+      "data": [
+        "データ分析",
+        "データの前提を確認し、指標の変化と次の検証方法を示します。",
+        "登録から購入までの流れを分析してください。先週は訪問 1,200 人、試用 180 人、購入 36 人、今週は順に 1,500 人、195 人、39 人です。どの段階を優先して改善すべきですか。",
+        [
+          "データ分析",
+          "分析して",
+          "データ集計",
+          "指標の変化",
+          "コンバージョン率",
+          "ファネル分析",
+          "傾向分析",
+          "前週比",
+          "スプレッドシート",
+          "csv"
+        ],
+        [
+          [
+            "データを点検",
+            "品質管理担当",
+            "集計単位、期間、指標の定義を確認し、欠損、重複、外れ値、比較できない期間を特定します。"
+          ],
+          [
+            "指標を計算",
+            "分析担当",
+            "計算式と比較表を示し、件数の変化と比率の変化を分け、影響の大きな段階や仮定を示します。"
+          ],
+          [
+            "結論を検証",
+            "検証担当",
+            "元データから主要な数値を再計算します。標本と分母を点検し、確認できた事実と仮説を分けます。"
+          ],
+          [
+            "検証案を提示",
+            "業務分析担当",
+            "質問に一文で答え、簡潔な表と分析の限界を添えて、仮説を検証する方法を一つ提案します。"
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-scope": [
+        "要件整理",
+        "利用場面、必須条件、希望条件、対象範囲を明確にします。"
+      ],
+      "tl-evidence": [
+        "根拠の確認",
+        "主張を原資料と照合し、数値を再計算して不確実な点を示します。"
+      ],
+      "tl-compare": [
+        "比較表",
+        "共通の基準で候補を比較し、制約や見落としやすい費用を示します。"
+      ],
+      "tl-acceptance": [
+        "受け入れ基準",
+        "検証手順、合格条件、結果別の次の行動を明確にします。"
+      ],
+      "tl-proposal": [
+        "企画書の下書き",
+        "課題、提案、必要な資源、リスクを読み手が判断できる形にまとめます。"
+      ],
+      "tl-actions": [
+        "実行計画",
+        "各項目の成果物、担当者、期限、作業の依存関係を整理します。"
+      ],
+      "tl-minutes": [
+        "会議の要約",
+        "会議記録から決定事項、合意した作業、未解決の論点を区別します。"
+      ],
+      "tl-data-check": [
+        "データ点検",
+        "比較に先立って単位、期間、対象範囲、データ品質を確認します。"
+      ],
+      "tl-metrics": [
+        "指標の内訳",
+        "変化量、割合、寄与度を計算し、結果から言える範囲を示します。"
+      ]
+    }
+  }
+}

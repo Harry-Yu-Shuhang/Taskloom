@@ -1,0 +1,1370 @@
+{
+  "en": {
+    "templates": {
+      "plan": [
+        "Project planning",
+        "Turn a scope, dependencies and acceptance criteria into a workable schedule.",
+        "A team of three has two weeks to host a client event for 80 people. The venue is booked. Plan milestones, assign roles, define acceptance checks and show what can run in parallel.",
+        [
+          "project plan",
+          "project planning",
+          "milestones",
+          "project schedule",
+          "delivery plan",
+          "break down tasks",
+          "task breakdown",
+          "parallel tasks",
+          "project timeline"
+        ],
+        [
+          [
+            "Set scope",
+            "Project lead",
+            "Identify the first deliverables, constraints and deferrable work. Flag assumptions that could change staffing needs."
+          ],
+          [
+            "Schedule work",
+            "Coordinator",
+            "Work back from delivery. Map owners, dependencies and parallel tasks, then check for scheduling conflicts."
+          ],
+          [
+            "Set checkpoints",
+            "Delivery lead",
+            "Define observable pass criteria and a check for each milestone. Specify what to cut if the schedule slips."
+          ]
+        ]
+      ],
+      "feature": [
+        "Feature development",
+        "Build from acceptance examples and deliver a small change with test results.",
+        "Add a date range filter to the existing order list. Keep the current sort order and handle empty results and a start date after the end date.",
+        [
+          "feature development",
+          "implement a feature",
+          "add a feature",
+          "add a",
+          "new feature",
+          "build a",
+          "implement",
+          "develop",
+          "add support",
+          "test-driven development",
+          "TDD"
+        ],
+        [
+          [
+            "Define behavior",
+            "Requirements analyst",
+            "Check current behavior. Cover typical, boundary and invalid inputs with examples and note what must stay unchanged."
+          ],
+          [
+            "Implement in steps",
+            "Developer",
+            "Verify a test fails because the behavior is missing. Make the smallest change that passes it and keep the test reproducible."
+          ],
+          [
+            "Check for regressions",
+            "Test engineer",
+            "Check new and related behavior. Report changed locations, commands, observed results and untested cases."
+          ]
+        ]
+      ],
+      "debug": [
+        "Troubleshooting",
+        "Reproduce the failure, test its cause and verify a focused fix.",
+        "The order list sometimes goes blank when I change filters on page two. Reproduce the issue, isolate the cause, fix it and verify pagination still works.",
+        [
+          "troubleshoot",
+          "troubleshooting",
+          "debug",
+          "bug",
+          "fix",
+          "crash",
+          "error",
+          "intermittent",
+          "root cause",
+          "reproduce",
+          "goes blank",
+          "failed"
+        ],
+        [
+          [
+            "Reproduce",
+            "Test engineer",
+            "Record the environment, shortest steps, a working comparison and failure rate. Note any symptoms you could not reproduce."
+          ],
+          [
+            "Isolate the cause",
+            "Diagnostics engineer",
+            "Find the first divergence in the data flow. Change one factor at a time and document evidence for and against each hypothesis."
+          ],
+          [
+            "Verify the fix",
+            "Developer",
+            "Propose or apply the smallest fix within scope. Rerun failing and working cases, report regressions and identify remaining risks."
+          ]
+        ]
+      ],
+      "review": [
+        "Code review",
+        "Rank findings by impact, with exact locations and ways to verify them.",
+        "Review the current branch against the main branch. Focus on compatibility with old data and duplicate submissions. Rank issues by severity with locations and triggers. Leave the code untouched.",
+        [
+          "code review",
+          "review code",
+          "review the current branch",
+          "review the changes",
+          "pull request",
+          "review a PR",
+          "review this diff",
+          "review the diff",
+          "review PR"
+        ],
+        [
+          [
+            "Trace changes",
+            "Code reviewer",
+            "Confirm the baseline and intent. Trace affected callers and data formats, separating regressions from existing behavior."
+          ],
+          [
+            "Verify impact",
+            "Test engineer",
+            "Choose revealing boundary cases and check whether the tests would catch regressions. Separate observed results from static analysis."
+          ],
+          [
+            "Report findings",
+            "Tech lead",
+            "Rank issues by impact with location, trigger and a focused remedy. If nothing blocks the change, report coverage and blind spots."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Project scope",
+        "Define the audience, first deliverables, constraints and work that can wait."
+      ],
+      "tl-milestones": [
+        "Milestone planning",
+        "Sequence dependencies, identify parallel work and adjust for limited staffing."
+      ],
+      "tl-acceptance-cases": [
+        "Acceptance examples",
+        "Design repeatable checks for expected results, edge cases and behavior to preserve."
+      ],
+      "tl-test-first": [
+        "Test-first development",
+        "Start with a failing example, implement a focused change and keep a repeatable test."
+      ],
+      "tl-reproduce": [
+        "Issue reproduction",
+        "Reduce a failure to short steps with a working comparison and a measured failure rate."
+      ],
+      "tl-root-cause": [
+        "Root cause analysis",
+        "Find the first divergence and test competing explanations one variable at a time."
+      ],
+      "tl-change-review": [
+        "Change review",
+        "Trace the impact on callers and stored data, then rank evidence-backed findings."
+      ],
+      "tl-regression": [
+        "Regression checks",
+        "Verify the affected path, nearby behavior and compatibility, noting residual risks."
+      ]
+    }
+  },
+  "es": {
+    "templates": {
+      "plan": [
+        "Plan de proyecto",
+        "Organiza entregas, dependencias y criterios de aceptación en un calendario viable.",
+        "Tres personas tienen dos semanas para preparar un encuentro con 80 clientes. El espacio ya está reservado. Define hitos, responsables y controles de aceptación e indica qué tareas se pueden hacer en paralelo.",
+        [
+          "plan de proyecto",
+          "planificar un proyecto",
+          "hitos",
+          "cronograma",
+          "calendario de entregas",
+          "planificación del proyecto",
+          "desglosar tareas",
+          "tareas en paralelo"
+        ],
+        [
+          [
+            "Delimitar el alcance",
+            "Responsable del proyecto",
+            "Enumera entregas iniciales, restricciones y tareas aplazables. Señala los supuestos que podrían cambiar las necesidades de personal."
+          ],
+          [
+            "Organizar el trabajo",
+            "Coordinación",
+            "Parte de la fecha final para asignar responsables, dependencias y tareas paralelas. Comprueba si coinciden varios compromisos para la misma persona."
+          ],
+          [
+            "Definir controles",
+            "Responsable de entrega",
+            "Define cómo comprobar cada hito y qué resultado se acepta. Indica qué se podría recortar en caso de retraso."
+          ]
+        ]
+      ],
+      "feature": [
+        "Nueva función",
+        "Parte de ejemplos de aceptación y entrega cambios mínimos con sus pruebas.",
+        "Añade un filtro por intervalo de fechas a la lista de pedidos. Conserva el orden actual y contempla resultados vacíos o una fecha inicial posterior a la final.",
+        [
+          "nueva función",
+          "desarrollar una función",
+          "añade un",
+          "agrega un",
+          "implementar",
+          "implementa",
+          "añadir funcionalidad",
+          "desarrollo guiado por pruebas",
+          "TDD"
+        ],
+        [
+          [
+            "Definir el comportamiento",
+            "Analista de requisitos",
+            "Examina el funcionamiento actual. Prepara ejemplos normales, límite y no válidos, e indica qué debe mantenerse."
+          ],
+          [
+            "Implementar por pasos",
+            "Desarrollo",
+            "Comprueba que la prueba falla por la función ausente. Aplica el cambio mínimo para que pase y conserva una prueba repetible."
+          ],
+          [
+            "Comprobar regresiones",
+            "Pruebas",
+            "Verifica la nueva función y las relacionadas. Indica ubicaciones modificadas, comandos, resultados y casos sin comprobar."
+          ]
+        ]
+      ],
+      "debug": [
+        "Diagnóstico de fallos",
+        "Reproduce el fallo, aísla su causa y comprueba una corrección concreta.",
+        "La lista de pedidos a veces queda en blanco al cambiar el filtro desde la segunda página. Reproduce el fallo, identifica la causa, corrígelo y comprueba que la paginación sigue funcionando.",
+        [
+          "diagnóstico de fallos",
+          "depurar",
+          "depuración",
+          "error",
+          "fallo",
+          "intermitente",
+          "reproduce el fallo",
+          "causa raíz",
+          "queda en blanco",
+          "corrígelo",
+          "corregir un error"
+        ],
+        [
+          [
+            "Reproducir el fallo",
+            "Pruebas",
+            "Registra entorno, pasos mínimos, un caso de control y frecuencia del fallo. Aclara qué síntomas no se han reproducido."
+          ],
+          [
+            "Aislar la causa",
+            "Diagnóstico",
+            "Busca la primera diferencia en el flujo de datos. Varía un solo factor y anota las pruebas a favor o en contra de cada hipótesis."
+          ],
+          [
+            "Verificar la solución",
+            "Desarrollo",
+            "Según el alcance autorizado, propón o aplica el cambio mínimo. Repite ambos casos e indica las regresiones y los riesgos pendientes."
+          ]
+        ]
+      ],
+      "review": [
+        "Revisión de código",
+        "Ordena los hallazgos por impacto e indica dónde y cómo comprobarlos.",
+        "Revisa los cambios de la rama actual respecto de la principal. Prioriza la compatibilidad con datos antiguos y los envíos duplicados. Ordena los problemas por gravedad con su ubicación y condiciones de aparición, sin modificar el código.",
+        [
+          "revisión de código",
+          "revisa los cambios",
+          "revisar código",
+          "solicitud de cambios",
+          "rama actual",
+          "revisa este PR",
+          "revisar el diff",
+          "revisar PR"
+        ],
+        [
+          [
+            "Analizar diferencias",
+            "Revisión de código",
+            "Confirma la referencia y el objetivo. Identifica los componentes y formatos afectados y distingue los defectos nuevos de los existentes."
+          ],
+          [
+            "Comprobar el impacto",
+            "Pruebas",
+            "Elige casos límite que revelen el problema y verifica la cobertura de regresiones. Separa las observaciones de las deducciones estáticas."
+          ],
+          [
+            "Redactar hallazgos",
+            "Responsable técnico",
+            "Prioriza cada problema con ubicación, condiciones y corrección mínima. Si nada bloquea la entrega, resume lo revisado y lo que falta."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Alcance del proyecto",
+        "Identifica destinatarios, primeras entregas, límites y tareas aplazables."
+      ],
+      "tl-milestones": [
+        "Planificación de hitos",
+        "Ordena dependencias y tareas paralelas teniendo en cuenta el personal disponible."
+      ],
+      "tl-acceptance-cases": [
+        "Ejemplos de aceptación",
+        "Diseña verificaciones repetibles para resultados previstos, límites y comportamientos que conservar."
+      ],
+      "tl-test-first": [
+        "Desarrollo con pruebas",
+        "Parte de un caso que falla, implementa un cambio concreto y conserva una prueba repetible."
+      ],
+      "tl-reproduce": [
+        "Reproducción del fallo",
+        "Reduce el fallo a pasos mínimos, con un caso de control y la frecuencia observada."
+      ],
+      "tl-root-cause": [
+        "Análisis de causas",
+        "Localiza la primera diferencia y contrasta explicaciones variando un factor cada vez."
+      ],
+      "tl-change-review": [
+        "Revisión de cambios",
+        "Comprueba efectos sobre componentes y datos guardados. Prioriza hallazgos con pruebas."
+      ],
+      "tl-regression": [
+        "Pruebas de regresión",
+        "Comprueba la ruta afectada, las funciones relacionadas y la compatibilidad. Anota riesgos pendientes."
+      ]
+    }
+  },
+  "fr": {
+    "templates": {
+      "plan": [
+        "Plan de projet",
+        "Organiser les livrables, les dépendances et les critères de validation dans un calendrier réaliste.",
+        "Notre équipe de trois personnes a deux semaines pour organiser une rencontre avec 80 clients. La salle est réservée. Définis les jalons, les rôles et les contrôles, en indiquant quelles tâches peuvent avancer en parallèle.",
+        [
+          "plan de projet",
+          "planifier un projet",
+          "planification du projet",
+          "jalons",
+          "calendrier de livraison",
+          "répartition des tâches",
+          "tâches en parallèle",
+          "échéancier"
+        ],
+        [
+          [
+            "Définir le périmètre",
+            "Chef de projet",
+            "Distinguer les premiers livrables, les contraintes et les tâches reportables. Signaler les hypothèses qui modifieraient les besoins en personnel."
+          ],
+          [
+            "Organiser les tâches",
+            "Coordination",
+            "Remonter depuis la livraison pour attribuer les rôles et repérer les dépendances et les tâches parallèles. Vérifier la disponibilité de chacun."
+          ],
+          [
+            "Préparer la validation",
+            "Responsable de livraison",
+            "Définir un résultat observable et un contrôle par jalon. Préciser ce qui peut être réduit en cas de retard."
+          ]
+        ]
+      ],
+      "feature": [
+        "Nouvelle fonctionnalité",
+        "Partir de cas d’acceptation pour livrer une modification ciblée et testée.",
+        "Ajoute un filtre de dates à la liste des commandes. Conserve le tri actuel et traite les résultats vides ainsi que le cas où la date de début dépasse celle de fin.",
+        [
+          "nouvelle fonctionnalité",
+          "développer une fonctionnalité",
+          "ajoute un",
+          "ajouter un",
+          "implémenter",
+          "implémente",
+          "développement piloté par les tests",
+          "TDD"
+        ],
+        [
+          [
+            "Préciser le besoin",
+            "Analyste fonctionnel",
+            "Examiner le comportement actuel. Décrire des exemples courants, limites et invalides, ainsi que les comportements à préserver."
+          ],
+          [
+            "Développer par étapes",
+            "Développement",
+            "Confirmer que le test échoue à cause du comportement manquant. Apporter le plus petit changement permettant de le réussir et conserver ce test."
+          ],
+          [
+            "Vérifier les régressions",
+            "Validation",
+            "Contrôler la nouveauté et les fonctions liées. Indiquer les fichiers modifiés, les commandes, les résultats et les cas non testés."
+          ]
+        ]
+      ],
+      "debug": [
+        "Diagnostic de panne",
+        "Reproduire l’anomalie, en isoler la cause et vérifier la correction.",
+        "La liste des commandes devient parfois vide quand je change de filtre sur la deuxième page. Reproduis le problème, trouve la cause, corrige-le et vérifie que la pagination fonctionne toujours.",
+        [
+          "diagnostic de panne",
+          "dépannage",
+          "débogage",
+          "déboguer",
+          "erreur",
+          "anomalie",
+          "problème intermittent",
+          "reproduis le problème",
+          "trouve la cause",
+          "corrige",
+          "bug"
+        ],
+        [
+          [
+            "Reproduire",
+            "Validation",
+            "Noter l’environnement, les étapes minimales, le cas témoin et la fréquence des échecs. Préciser les symptômes non reproduits."
+          ],
+          [
+            "Isoler la cause",
+            "Diagnostic",
+            "Repérer le premier écart dans le flux de données. Faire varier un seul facteur et noter ce qui confirme ou infirme chaque hypothèse."
+          ],
+          [
+            "Valider la correction",
+            "Développement",
+            "Selon le périmètre autorisé, proposer ou appliquer une correction minimale. Rejouer les deux cas et signaler les régressions et risques restants."
+          ]
+        ]
+      ],
+      "review": [
+        "Revue de code",
+        "Classer les constats par impact, avec leur emplacement et une méthode de vérification.",
+        "Compare la branche actuelle à la branche principale. Vérifie la compatibilité avec les anciennes données et les doubles envois. Classe les problèmes par gravité avec leur emplacement et les conditions de déclenchement, sans modifier le code.",
+        [
+          "revue de code",
+          "relire le code",
+          "examiner les modifications",
+          "branche actuelle",
+          "demande de fusion",
+          "relire cette PR",
+          "branche principale",
+          "revue de PR"
+        ],
+        [
+          [
+            "Examiner les écarts",
+            "Relecture du code",
+            "Confirmer le point de comparaison et l’objectif. Suivre les appels et formats touchés, en distinguant les régressions des problèmes existants."
+          ],
+          [
+            "Vérifier les effets",
+            "Validation",
+            "Choisir des cas limites révélateurs et vérifier si les tests détecteraient les régressions. Séparer observations et déductions statiques."
+          ],
+          [
+            "Rédiger l’avis",
+            "Responsable technique",
+            "Classer les problèmes par impact avec emplacement, déclencheur et correction ciblée. Si rien ne bloque, préciser la couverture et les lacunes."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Périmètre du projet",
+        "Préciser les destinataires, les premiers livrables, les contraintes et les tâches reportables."
+      ],
+      "tl-milestones": [
+        "Planification des jalons",
+        "Ordonner les dépendances et les travaux parallèles en tenant compte des disponibilités."
+      ],
+      "tl-acceptance-cases": [
+        "Cas d’acceptation",
+        "Concevoir des contrôles reproductibles pour les résultats attendus, les limites et les acquis à préserver."
+      ],
+      "tl-test-first": [
+        "Tests avant le code",
+        "Partir d’un test en échec, apporter une modification ciblée et conserver le test."
+      ],
+      "tl-reproduce": [
+        "Reproduction du problème",
+        "Isoler les étapes minimales avec un cas témoin et la fréquence observée."
+      ],
+      "tl-root-cause": [
+        "Analyse des causes",
+        "Repérer le premier écart et vérifier les explications en faisant varier un facteur à la fois."
+      ],
+      "tl-change-review": [
+        "Analyse des changements",
+        "Évaluer les effets sur les appels et les données stockées. Classer les constats étayés."
+      ],
+      "tl-regression": [
+        "Tests de régression",
+        "Contrôler le parcours modifié, les fonctions voisines et la compatibilité. Noter les risques restants."
+      ]
+    }
+  },
+  "de": {
+    "templates": {
+      "plan": [
+        "Projektplanung",
+        "Lieferumfang, Abhängigkeiten und Abnahmekriterien in einen realistischen Zeitplan bringen.",
+        "Unser dreiköpfiges Team hat zwei Wochen für ein Kundentreffen mit 80 Gästen. Der Raum ist gebucht. Plane Meilensteine, Zuständigkeiten und Abnahmen. Zeige, was parallel laufen kann.",
+        [
+          "projektplanung",
+          "projektplan",
+          "projekt planen",
+          "meilensteine",
+          "zeitplan",
+          "abnahmekriterien",
+          "aufgaben verteilen",
+          "parallel laufen",
+          "ressourcenplanung"
+        ],
+        [
+          [
+            "Umfang klären",
+            "Projektleitung",
+            "Erste Ergebnisse, feste Vorgaben und aufschiebbare Aufgaben festhalten. Annahmen markieren, die den Personalbedarf verändern könnten."
+          ],
+          [
+            "Arbeit aufteilen",
+            "Koordination",
+            "Vom Liefertermin zurückplanen. Zuständigkeiten, Abhängigkeiten und parallele Arbeiten eintragen und Doppelbelegungen prüfen."
+          ],
+          [
+            "Abnahme planen",
+            "Lieferverantwortung",
+            "Für jeden Meilenstein ein beobachtbares Bestehenskriterium und die Prüfmethode festlegen. Kürzungsmöglichkeiten bei Verzug benennen."
+          ]
+        ]
+      ],
+      "feature": [
+        "Funktion entwickeln",
+        "Anhand von Abnahmefällen eine gezielte Änderung umsetzen und testen.",
+        "Ergänze die Bestellliste um einen Datumsfilter. Behalte die Sortierung bei und berücksichtige leere Ergebnisse sowie ein Startdatum nach dem Enddatum.",
+        [
+          "funktion entwickeln",
+          "neue funktion",
+          "ergänze",
+          "füge hinzu",
+          "implementiere",
+          "implementierung",
+          "funktion hinzufügen",
+          "entwickle",
+          "testgetriebene entwicklung",
+          "TDD"
+        ],
+        [
+          [
+            "Verhalten festlegen",
+            "Anforderungsanalyse",
+            "Bisheriges Verhalten prüfen. Beispiele für reguläre Eingaben, Grenzfälle und ungültige Werte formulieren. Bestehende Zusagen festhalten."
+          ],
+          [
+            "Schrittweise umsetzen",
+            "Entwicklung",
+            "Sicherstellen, dass der Test wegen der fehlenden Funktion scheitert. Mit der kleinsten passenden Änderung zum Erfolg bringen und den Test behalten."
+          ],
+          [
+            "Regressionen prüfen",
+            "Qualitätssicherung",
+            "Neue und angrenzende Funktionen prüfen. Geänderte Stellen, Testbefehle, tatsächliche Ergebnisse und offene Fälle angeben."
+          ]
+        ]
+      ],
+      "debug": [
+        "Fehlerdiagnose",
+        "Fehler nachstellen, Ursachen prüfen und eine gezielte Korrektur absichern.",
+        "Wenn ich auf Seite zwei den Filter wechsle, bleibt die Bestellliste gelegentlich leer. Stelle den Fehler nach, finde und behebe die Ursache und prüfe die Seitennavigation.",
+        [
+          "fehlerdiagnose",
+          "fehlersuche",
+          "fehler",
+          "debuggen",
+          "absturz",
+          "ursache",
+          "behebe",
+          "gelegentlich leer",
+          "reproduzieren",
+          "fehler nachstellen"
+        ],
+        [
+          [
+            "Fehler nachstellen",
+            "Qualitätssicherung",
+            "Umgebung, kürzeste Schrittfolge, funktionierenden Vergleichsfall und Fehlerhäufigkeit angeben. Nicht reproduzierte Symptome kennzeichnen."
+          ],
+          [
+            "Ursache eingrenzen",
+            "Diagnose",
+            "Die erste Abweichung im Datenfluss suchen. Jeweils nur einen Faktor ändern und Belege für und gegen jede Vermutung festhalten."
+          ],
+          [
+            "Korrektur prüfen",
+            "Entwicklung",
+            "Im erlaubten Rahmen eine minimale Änderung vorschlagen oder umsetzen. Beide Fälle wiederholen und Regressionen sowie Restrisiken nennen."
+          ]
+        ]
+      ],
+      "review": [
+        "Code-Review",
+        "Befunde nach Auswirkung ordnen und mit Fundstelle und Prüfschritten belegen.",
+        "Prüfe den aktuellen Branch gegen den Hauptbranch, besonders auf Kompatibilität mit Altdaten und doppelte Übermittlungen. Ordne Befunde nach Schweregrad und nenne Fundstelle und Auslöser. Ändere keinen Code.",
+        [
+          "code-review",
+          "code prüfen",
+          "aktuellen branch",
+          "hauptbranch",
+          "pull-request",
+          "änderungen prüfen",
+          "codeprüfung",
+          "PR prüfen"
+        ],
+        [
+          [
+            "Änderungen verfolgen",
+            "Codeprüfung",
+            "Vergleichsstand und Ziel klären. Betroffene Aufrufer und Datenformate verfolgen und neue Fehler von bestehendem Verhalten abgrenzen."
+          ],
+          [
+            "Auswirkung prüfen",
+            "Qualitätssicherung",
+            "Aussagekräftige Grenzfälle auswählen und prüfen, ob die Tests Regressionen erkennen würden. Messwerte von statischen Schlussfolgerungen trennen."
+          ],
+          [
+            "Befunde einordnen",
+            "Technische Leitung",
+            "Befunde nach Auswirkung mit Fundstelle, Auslöser und kleinster Korrektur ordnen. Ohne Blocker Prüfumfang und Lücken nennen."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Projektumfang",
+        "Zielgruppe, erste Ergebnisse, Vorgaben und aufschiebbare Arbeit bestimmen."
+      ],
+      "tl-milestones": [
+        "Meilensteinplanung",
+        "Abhängigkeiten und parallele Aufgaben nach verfügbarer Kapazität planen."
+      ],
+      "tl-acceptance-cases": [
+        "Abnahmebeispiele",
+        "Wiederholbare Prüfungen für erwartete Ergebnisse, Grenzfälle und bestehendes Verhalten entwerfen."
+      ],
+      "tl-test-first": [
+        "Testgetriebene Entwicklung",
+        "Mit einem fehlschlagenden Test beginnen, gezielt ändern und den Test beibehalten."
+      ],
+      "tl-reproduce": [
+        "Fehler nachstellen",
+        "Kürzeste Schrittfolge mit Vergleichsfall und gemessener Fehlerhäufigkeit festhalten."
+      ],
+      "tl-root-cause": [
+        "Ursachenanalyse",
+        "Erste Abweichung ermitteln und mögliche Erklärungen mit je einer veränderten Größe prüfen."
+      ],
+      "tl-change-review": [
+        "Änderungsprüfung",
+        "Auswirkungen auf Aufrufer und gespeicherte Daten verfolgen und belegte Befunde gewichten."
+      ],
+      "tl-regression": [
+        "Regressionstests",
+        "Änderung, angrenzende Funktionen und Kompatibilität prüfen und Restrisiken festhalten."
+      ]
+    }
+  },
+  "pt": {
+    "templates": {
+      "plan": [
+        "Plano de projeto",
+        "Organize entregas, dependências e critérios de aceite em um cronograma viável.",
+        "Uma equipe de três pessoas tem duas semanas para realizar um encontro com 80 clientes. O espaço está reservado. Defina marcos, responsáveis e critérios de aceite e mostre o que pode ser feito em paralelo.",
+        [
+          "plano de projeto",
+          "planejar um projeto",
+          "planejamento do projeto",
+          "cronograma",
+          "marcos",
+          "divisão de tarefas",
+          "em paralelo",
+          "critérios de aceite"
+        ],
+        [
+          [
+            "Definir o escopo",
+            "Líder do projeto",
+            "Liste as primeiras entregas, as restrições e o que pode esperar. Destaque premissas que mudariam a necessidade de pessoal."
+          ],
+          [
+            "Distribuir tarefas",
+            "Coordenação",
+            "Planeje a partir da data de entrega. Atribua responsáveis, identifique dependências e tarefas paralelas e verifique conflitos de agenda."
+          ],
+          [
+            "Definir o aceite",
+            "Líder de entrega",
+            "Para cada marco, indique como verificar o resultado e o que caracteriza a aprovação. Aponte cortes possíveis se houver atraso."
+          ]
+        ]
+      ],
+      "feature": [
+        "Nova funcionalidade",
+        "Use exemplos de aceite para implementar uma mudança mínima e mostrar os testes.",
+        "Adicione um filtro por intervalo de datas à lista de pedidos. Mantenha a ordenação atual e trate resultados vazios e uma data inicial posterior à data final.",
+        [
+          "nova funcionalidade",
+          "desenvolver funcionalidade",
+          "implemente",
+          "implementar",
+          "adicione um",
+          "adicionar um",
+          "desenvolva",
+          "desenvolvimento guiado por testes",
+          "TDD"
+        ],
+        [
+          [
+            "Definir o comportamento",
+            "Análise de requisitos",
+            "Confira o comportamento atual. Defina exemplos comuns, casos de limite e entradas inválidas. Registre o que deve ser preservado."
+          ],
+          [
+            "Implementar por etapas",
+            "Desenvolvimento",
+            "Confirme que o teste falha pela falta do comportamento previsto. Faça a menor alteração para passar e mantenha o teste reproduzível."
+          ],
+          [
+            "Verificar regressões",
+            "Testes",
+            "Confira a funcionalidade nova e as relacionadas. Informe pontos alterados, comandos, resultados observados e casos ainda não testados."
+          ]
+        ]
+      ],
+      "debug": [
+        "Diagnóstico de falhas",
+        "Reproduza a falha, isole a causa e confirme a correção.",
+        "Às vezes a lista de pedidos fica vazia quando mudo o filtro na segunda página. Reproduza o erro, identifique a causa, corrija o problema e confira a paginação.",
+        [
+          "diagnóstico de falhas",
+          "depurar",
+          "depuração",
+          "erro",
+          "falha",
+          "corrija",
+          "fica vazia",
+          "reproduza",
+          "causa raiz",
+          "travamento",
+          "bug"
+        ],
+        [
+          [
+            "Reproduzir a falha",
+            "Testes",
+            "Registre ambiente, passos mínimos, um caso de controle e a frequência da falha. Indique os sintomas que não conseguiu reproduzir."
+          ],
+          [
+            "Isolar a causa",
+            "Diagnóstico",
+            "Identifique a primeira divergência no fluxo de dados. Varie um fator por vez e registre evidências a favor ou contra cada hipótese."
+          ],
+          [
+            "Validar a correção",
+            "Desenvolvimento",
+            "Conforme a autorização, proponha ou aplique o menor ajuste. Repita os dois casos e informe regressões e riscos pendentes."
+          ]
+        ]
+      ],
+      "review": [
+        "Revisão de código",
+        "Classifique os problemas por impacto, com localização e formas de verificação.",
+        "Revise a branch atual em relação à principal. Priorize a compatibilidade com dados antigos e os envios duplicados. Ordene os problemas por gravidade e indique onde e em que condições ocorrem. Preserve o código.",
+        [
+          "revisão de código",
+          "revise a branch",
+          "revise as alterações",
+          "revisar código",
+          "branch atual",
+          "solicitação de integração",
+          "pull request",
+          "revisar PR"
+        ],
+        [
+          [
+            "Examinar alterações",
+            "Revisão de código",
+            "Confirme a base de comparação e o objetivo. Rastreie chamadas e formatos afetados e separe regressões de problemas já existentes."
+          ],
+          [
+            "Confirmar o impacto",
+            "Testes",
+            "Escolha casos de limite relevantes e verifique se os testes detectariam regressões. Separe resultados observados de inferências estáticas."
+          ],
+          [
+            "Consolidar o parecer",
+            "Liderança técnica",
+            "Ordene os problemas por impacto com local, condição e ajuste mínimo. Se nada impedir a entrega, indique a cobertura e as lacunas."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Escopo do projeto",
+        "Defina o público, as primeiras entregas, as restrições e o que pode esperar."
+      ],
+      "tl-milestones": [
+        "Planejamento de marcos",
+        "Organize dependências e atividades paralelas considerando a equipe disponível."
+      ],
+      "tl-acceptance-cases": [
+        "Exemplos de aceite",
+        "Crie verificações repetíveis para resultados, limites e comportamentos a preservar."
+      ],
+      "tl-test-first": [
+        "Testes antes do código",
+        "Comece por um caso que falha, faça uma mudança específica e mantenha o teste."
+      ],
+      "tl-reproduce": [
+        "Reprodução da falha",
+        "Encontre os passos mínimos, um caso de controle e a frequência observada."
+      ],
+      "tl-root-cause": [
+        "Análise de causa",
+        "Identifique a primeira divergência e teste as hipóteses variando um fator por vez."
+      ],
+      "tl-change-review": [
+        "Análise de alterações",
+        "Avalie o impacto sobre chamadas e dados salvos. Priorize problemas com evidências."
+      ],
+      "tl-regression": [
+        "Testes de regressão",
+        "Confira o fluxo alterado, funções relacionadas, compatibilidade e riscos pendentes."
+      ]
+    }
+  },
+  "ru": {
+    "templates": {
+      "plan": [
+        "План проекта",
+        "Согласуйте результаты, зависимости и критерии приёмки с доступными сроками.",
+        "Команде из трёх человек нужно за две недели провести встречу для 80 клиентов. Площадка уже забронирована. Наметь этапы, распредели роли и подготовь список проверок. Что можно делать параллельно?",
+        [
+          "план проекта",
+          "планирование проекта",
+          "график работ",
+          "план работ",
+          "распредели роли",
+          "этапы проекта",
+          "контрольные точки",
+          "распределить задачи",
+          "параллельно"
+        ],
+        [
+          [
+            "Задать рамки",
+            "Руководитель проекта",
+            "Перечисли первые результаты, ограничения и задачи, которые можно отложить. Укажи допущения, влияющие на состав команды."
+          ],
+          [
+            "Распределить работу",
+            "Координатор",
+            "Отсчитай сроки от даты сдачи. Укажи ответственных, зависимости и параллельные задачи. Проверь занятость участников."
+          ],
+          [
+            "Подготовить приёмку",
+            "Ответственный за сдачу",
+            "Для каждого этапа укажи проверяемый результат и способ проверки. Опиши, как сократить объём работ при задержке."
+          ]
+        ]
+      ],
+      "feature": [
+        "Разработка функции",
+        "От примеров приёмки к точечным изменениям и результатам тестов.",
+        "Добавь в список заказов фильтр по диапазону дат. Сохрани текущую сортировку. Обработай пустую выборку и случай, когда начальная дата позже конечной.",
+        [
+          "разработка функции",
+          "новая функция",
+          "добавь",
+          "добавить",
+          "реализуй",
+          "реализовать",
+          "разработай",
+          "разработка через тестирование",
+          "TDD"
+        ],
+        [
+          [
+            "Уточнить поведение",
+            "Аналитик",
+            "Изучи текущее поведение. Подготовь обычные и граничные примеры, а также неверные входные данные. Укажи, что должно сохраниться."
+          ],
+          [
+            "Внести изменения",
+            "Разработчик",
+            "Убедись, что тест падает из-за отсутствия нужного поведения. Внеси минимальные изменения для прохождения теста и сохрани его."
+          ],
+          [
+            "Проверить регрессии",
+            "Тестировщик",
+            "Проверь новую функцию и смежные сценарии. Перечисли затронутые участки, команды, результаты и непроверенные случаи."
+          ]
+        ]
+      ],
+      "debug": [
+        "Диагностика сбоев",
+        "Воспроизведите сбой, проверьте причину и подтвердите результат исправления.",
+        "Если изменить фильтр на второй странице, список заказов иногда пустеет. Воспроизведи сбой, найди и устрани причину. Убедись, что переход между страницами работает.",
+        [
+          "диагностика сбоев",
+          "отладка",
+          "ошибка",
+          "сбой",
+          "сбои",
+          "воспроизведи",
+          "исправь",
+          "найди причину",
+          "устрани причину",
+          "пустеет",
+          "зависает"
+        ],
+        [
+          [
+            "Воспроизвести сбой",
+            "Тестировщик",
+            "Запиши окружение, кратчайшую последовательность действий, рабочий пример для сравнения и частоту сбоев. Отметь неподтверждённые симптомы."
+          ],
+          [
+            "Найти причину",
+            "Инженер по диагностике",
+            "Найди первое расхождение в потоке данных. Меняй один фактор за раз и фиксируй, что подтверждает или опровергает каждую гипотезу."
+          ],
+          [
+            "Проверить исправление",
+            "Разработчик",
+            "В пределах полномочий предложи или внеси минимальную правку. Повтори оба сценария, опиши регрессии и оставшиеся риски."
+          ]
+        ]
+      ],
+      "review": [
+        "Ревью кода",
+        "Расставьте замечания по важности, укажите место и способ проверки.",
+        "Сравни текущую ветку с основной. Проверь совместимость со старыми данными и повторную отправку. Укажи серьёзность, место и условия возникновения каждой проблемы. Не меняй код.",
+        [
+          "ревью кода",
+          "проверка кода",
+          "проверь изменения",
+          "текущую ветку",
+          "проверь код",
+          "запрос на слияние",
+          "код-ревью",
+          "проверь PR"
+        ],
+        [
+          [
+            "Изучить изменения",
+            "Рецензент",
+            "Уточни базовую версию и цель правок. Проследи затронутые вызовы и форматы данных. Отдели новые проблемы от прежних."
+          ],
+          [
+            "Проверить влияние",
+            "Тестировщик",
+            "Подбери показательные граничные случаи. Проверь, заметят ли тесты регрессию. Отдели наблюдения от выводов по коду."
+          ],
+          [
+            "Составить отзыв",
+            "Технический руководитель",
+            "Упорядочи замечания по последствиям, укажи место, условие и минимальную правку. Если препятствий нет, опиши охват и пробелы проверки."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "Рамки проекта",
+        "Определите аудиторию, первые результаты, ограничения и отложенные задачи."
+      ],
+      "tl-milestones": [
+        "Планирование этапов",
+        "Учитывайте зависимости, параллельные задачи и загрузку команды."
+      ],
+      "tl-acceptance-cases": [
+        "Примеры приёмки",
+        "Подготовьте повторяемые проверки ожидаемых результатов, границ и прежнего поведения."
+      ],
+      "tl-test-first": [
+        "Разработка через тесты",
+        "Начните с падающего теста, внесите точечную правку и сохраните тест."
+      ],
+      "tl-reproduce": [
+        "Воспроизведение сбоя",
+        "Сократите сценарий до минимума, зафиксируйте рабочий пример и частоту сбоев."
+      ],
+      "tl-root-cause": [
+        "Поиск причины",
+        "Найдите первое расхождение и проверьте гипотезы, меняя по одному фактору."
+      ],
+      "tl-change-review": [
+        "Анализ изменений",
+        "Оцените влияние на вызовы и сохранённые данные. Расставьте подтверждённые замечания по важности."
+      ],
+      "tl-regression": [
+        "Проверка регрессий",
+        "Проверьте затронутый сценарий, смежные функции и совместимость. Опишите остаточные риски."
+      ]
+    }
+  },
+  "ar": {
+    "templates": {
+      "plan": [
+        "تخطيط المشروع",
+        "حوّل نطاق العمل والتبعيات ومعايير القبول إلى جدول قابل للتنفيذ.",
+        "أمام فريقنا المكوّن من ثلاثة أشخاص أسبوعان لتنظيم لقاء مع 80 عميلاً. حجزنا القاعة. حدّد المراحل ووزّع الأدوار وأعدّ قائمة تحقق للقبول، وبيّن المهام التي يمكن تنفيذها بالتوازي.",
+        [
+          "تخطيط المشروع",
+          "خطة مشروع",
+          "خطة المشروع",
+          "جدول زمني",
+          "جدول العمل",
+          "توزيع المهام",
+          "توزيع الأدوار",
+          "حدّد المراحل",
+          "بالتوازي"
+        ],
+        [
+          [
+            "تحديد النطاق",
+            "مدير المشروع",
+            "حدّد المخرجات الأولى والقيود وما يمكن تأجيله. اذكر الافتراضات التي قد تغيّر عدد الأشخاص المطلوبين."
+          ],
+          [
+            "توزيع العمل",
+            "منسق المشروع",
+            "ابدأ من موعد التسليم واعمل إلى الوراء. حدّد المسؤوليات والتبعيات والمهام المتوازية وتحقق من تعارض المواعيد."
+          ],
+          [
+            "وضع معايير القبول",
+            "مسؤول التسليم",
+            "حدّد لكل مرحلة نتيجة قابلة للملاحظة وطريقة للتحقق منها. وضّح ما يمكن الاستغناء عنه إذا تأخر التنفيذ."
+          ]
+        ]
+      ],
+      "feature": [
+        "تطوير ميزة",
+        "انطلق من أمثلة القبول ونفّذ أصغر تعديل مناسب مع توثيق نتائج الاختبارات.",
+        "أضف إلى قائمة الطلبات مرشحاً حسب نطاق التاريخ. حافظ على الترتيب الحالي وعالج غياب النتائج وحالة وقوع تاريخ البداية بعد تاريخ النهاية.",
+        [
+          "تطوير ميزة",
+          "ميزة جديدة",
+          "أضف إلى",
+          "إضافة ميزة",
+          "أضف ميزة",
+          "تنفيذ ميزة",
+          "تطوير وظيفة",
+          "التطوير بالاختبارات",
+          "TDD"
+        ],
+        [
+          [
+            "تحديد السلوك",
+            "محلل المتطلبات",
+            "راجع السلوك الحالي وحدّد أمثلة للمدخلات المعتادة والحدية وغير الصالحة. سجّل ما يجب أن يبقى على حاله."
+          ],
+          [
+            "التنفيذ التدريجي",
+            "المطوّر",
+            "تحقق من أن الاختبار يفشل لغياب السلوك المطلوب. نفّذ أصغر تعديل يجعله ينجح واحتفظ بالاختبار لإعادة تشغيله."
+          ],
+          [
+            "اختبار التراجع",
+            "مهندس الاختبار",
+            "تحقق من الميزة الجديدة والوظائف المرتبطة بها. اذكر مواضع التعديل والأوامر والنتائج الفعلية والحالات التي لم تختبرها."
+          ]
+        ]
+      ],
+      "debug": [
+        "تشخيص الأعطال",
+        "أعد إظهار الخلل وحدّد سببه وتحقق من أثر الإصلاح.",
+        "تظهر قائمة الطلبات فارغة أحياناً عند تغيير المرشح في الصفحة الثانية. أعد إظهار الخلل وحدّد سببه وأصلحه وتحقق من عمل التنقل بين الصفحات.",
+        [
+          "تشخيص الأعطال",
+          "تشخيص الخلل",
+          "تصحيح الأخطاء",
+          "استكشاف الأخطاء",
+          "خطأ",
+          "خلل",
+          "عطل",
+          "أصلح",
+          "تظهر قائمة الطلبات فارغة",
+          "السبب الجذري"
+        ],
+        [
+          [
+            "إعادة إظهار الخلل",
+            "مهندس الاختبار",
+            "وثّق البيئة وأقصر خطوات التشغيل وحالة سليمة للمقارنة ومعدل حدوث الخلل. حدّد الأعراض التي لم تتمكن من تكرارها."
+          ],
+          [
+            "عزل السبب",
+            "مهندس التشخيص",
+            "حدّد أول اختلاف في مسار البيانات. غيّر عاملاً واحداً في كل مرة وسجّل الأدلة التي تؤيد كل فرضية أو تنفيها."
+          ],
+          [
+            "التحقق من الإصلاح",
+            "المطوّر",
+            "اقترح أصغر إصلاح أو نفّذه ضمن الصلاحيات المتاحة. أعد اختبار الحالتين واذكر أي تراجع والمخاطر المتبقية."
+          ]
+        ]
+      ],
+      "review": [
+        "مراجعة الكود",
+        "رتّب الملاحظات حسب أثرها وحدّد موضع كل مشكلة وكيفية التحقق منها.",
+        "راجع تغييرات الفرع الحالي مقارنة بالفرع الرئيسي. ركّز على التوافق مع البيانات القديمة والإرسال المتكرر. رتّب المشكلات حسب خطورتها وحدّد مواضعها وظروف ظهورها. اترك الكود دون تعديل.",
+        [
+          "مراجعة الكود",
+          "مراجعة الشيفرة",
+          "راجع الكود",
+          "راجع تغييرات",
+          "الفرع الحالي",
+          "طلب دمج",
+          "مراجعة التعديلات",
+          "مراجعة PR"
+        ],
+        [
+          [
+            "تتبّع التغييرات",
+            "مراجع الكود",
+            "حدّد مرجع المقارنة وهدف التعديل. تتبّع مواضع الاستدعاء وتنسيقات البيانات المتأثرة، وافصل المشكلات الجديدة عن السلوك السابق."
+          ],
+          [
+            "التحقق من الأثر",
+            "مهندس الاختبار",
+            "اختر حالات حدية تكشف الخلل وتحقق من قدرة الاختبارات على رصد التراجع. ميّز النتائج الفعلية عن الاستنتاجات المبنية على قراءة الكود."
+          ],
+          [
+            "تلخيص الملاحظات",
+            "المسؤول التقني",
+            "رتّب المشكلات حسب أثرها مع موضع كل منها وشرط ظهورها وأصغر إصلاح مقترح. إذا لم توجد عوائق فبيّن حدود المراجعة وما لم تفحصه."
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "نطاق المشروع",
+        "حدّد المستفيدين والمخرجات الأولى والقيود والعمل الذي يمكن تأجيله."
+      ],
+      "tl-milestones": [
+        "جدولة المراحل",
+        "رتّب التبعيات والمهام المتوازية وفق قدرة الفريق المتاحة."
+      ],
+      "tl-acceptance-cases": [
+        "أمثلة القبول",
+        "صمّم اختبارات قابلة للتكرار للنتائج المتوقعة والحالات الحدية والسلوك المطلوب الحفاظ عليه."
+      ],
+      "tl-test-first": [
+        "التطوير بالاختبارات",
+        "ابدأ بحالة تفشل ثم نفّذ تعديلاً محدداً واحتفظ بالاختبار."
+      ],
+      "tl-reproduce": [
+        "تكرار الخلل",
+        "اختصر خطوات إظهار الخلل وسجّل حالة سليمة للمقارنة ومعدل حدوثه."
+      ],
+      "tl-root-cause": [
+        "تحليل السبب الجذري",
+        "حدّد أول اختلاف واختبر التفسيرات بتغيير عامل واحد في كل مرة."
+      ],
+      "tl-change-review": [
+        "مراجعة التغييرات",
+        "تتبّع الأثر على الاستدعاءات والبيانات المخزّنة ورتّب الملاحظات المدعومة بالأدلة."
+      ],
+      "tl-regression": [
+        "اختبارات التراجع",
+        "تحقّق من المسار المتأثر والوظائف القريبة والتوافق وسجّل المخاطر المتبقية."
+      ]
+    }
+  },
+  "ja": {
+    "templates": {
+      "plan": [
+        "プロジェクト計画",
+        "成果物と依存関係、受け入れ条件を実行可能な日程にまとめます。",
+        "3人で2週間後に顧客80人の交流会を開きます。会場は予約済みです。節目ごとの担当と確認項目を決め、並行して進められる作業を示してください。",
+        [
+          "プロジェクト計画",
+          "プロジェクトの計画",
+          "工程表",
+          "日程を組む",
+          "マイルストーン",
+          "作業分担",
+          "タスク分解",
+          "並行して",
+          "スケジュール",
+          "担当と確認項目"
+        ],
+        [
+          [
+            "範囲を決める",
+            "プロジェクト責任者",
+            "最初の成果物、制約、後回しにできる作業を整理し、必要な人員に影響する前提を明示する。"
+          ],
+          [
+            "作業を割り振る",
+            "進行担当",
+            "納期から逆算し、担当者、前提条件、並行できる作業を整理する。同じ人に作業が集中していないか確認する。"
+          ],
+          [
+            "受け入れ条件を決める",
+            "納品担当",
+            "節目ごとに合格と判断できる結果と確認方法を決め、遅れた場合に削れる作業を示す。"
+          ]
+        ]
+      ],
+      "feature": [
+        "機能開発",
+        "受け入れ例から最小限の変更を実装し、テスト結果をまとめます。",
+        "注文一覧に日付範囲で絞り込む機能を追加してください。既存の並び順を維持し、該当なしの場合と開始日が終了日より後の場合にも対応してください。",
+        [
+          "機能開発",
+          "新機能",
+          "機能を追加",
+          "機能追加",
+          "追加して",
+          "実装して",
+          "開発して",
+          "テスト駆動開発",
+          "TDD"
+        ],
+        [
+          [
+            "動作を定義する",
+            "要件担当",
+            "現在の動作を確認し、通常の入力、境界値、不正な入力の受け入れ例を作る。維持すべき動作を明記する。"
+          ],
+          [
+            "段階的に実装する",
+            "開発担当",
+            "目的の動作が未実装のためにテストが失敗することを確認する。必要最小限の変更で合格させ、テストを残す。"
+          ],
+          [
+            "回帰を確認する",
+            "テスト担当",
+            "新機能と関連機能を確認し、変更箇所、実行コマンド、結果、未検証のケースをまとめる。"
+          ]
+        ]
+      ],
+      "debug": [
+        "不具合調査",
+        "現象を再現して原因を絞り込み、修正の効果を検証します。",
+        "注文一覧の2ページ目で絞り込み条件を変えると、一覧が空になることがあります。再現して原因を突き止め、修正後もページ移動が正常に動くことを確認してください。",
+        [
+          "不具合調査",
+          "原因を突き止め",
+          "空になる",
+          "エラー",
+          "不具合",
+          "クラッシュ",
+          "バグ",
+          "再現して",
+          "原因調査",
+          "デバッグ",
+          "修正"
+        ],
+        [
+          [
+            "現象を再現する",
+            "テスト担当",
+            "環境、最短の再現手順、正常な比較例、発生頻度を記録し、再現できなかった症状も明記する。"
+          ],
+          [
+            "原因を切り分ける",
+            "調査担当",
+            "データの流れを追い、最初の差異を探す。条件を一つずつ変え、仮説を支持する証拠と反証を記録する。"
+          ],
+          [
+            "修正を検証する",
+            "開発担当",
+            "許可された範囲で最小限の修正を提案または実施する。異常例と正常例を再確認し、回帰の有無と残るリスクを示す。"
+          ]
+        ]
+      ],
+      "review": [
+        "コードレビュー",
+        "影響の大きい指摘から順に、該当箇所と確認方法を示します。",
+        "現在のブランチとメインブランチの差分をレビューしてください。旧データとの互換性と二重送信を重点に、重要度順に該当箇所と発生条件を示し、コードは変更しないでください。",
+        [
+          "コードレビュー",
+          "コードをレビュー",
+          "差分をレビュー",
+          "プルリクエスト",
+          "変更点の確認",
+          "現在のブランチ",
+          "メインブランチ",
+          "PRレビュー"
+        ],
+        [
+          [
+            "差分をたどる",
+            "レビュー担当",
+            "比較元と変更意図を確認する。影響を受ける呼び出し元とデータ形式をたどり、新たな問題と既存動作を区別する。"
+          ],
+          [
+            "影響を確かめる",
+            "テスト担当",
+            "問題が現れる境界例を選び、回帰を検知できるテストがあるか確認する。実測結果とコードからの推論を分ける。"
+          ],
+          [
+            "指摘を整理する",
+            "技術責任者",
+            "影響順に該当箇所、発生条件、最小限の修正案を示す。重大な問題がなければ確認範囲と未確認点を伝える。"
+          ]
+        ]
+      ]
+    },
+    "skills": {
+      "tl-project-scope": [
+        "対象範囲の整理",
+        "対象者、最初の成果物、制約、後回しにできる作業を整理します。"
+      ],
+      "tl-milestones": [
+        "工程の計画",
+        "人員を考慮して依存関係と並行作業を整理し、節目を決めます。"
+      ],
+      "tl-acceptance-cases": [
+        "受け入れ例",
+        "期待結果、境界値、維持すべき動作を繰り返し確認できる例を考えます。"
+      ],
+      "tl-test-first": [
+        "テスト駆動開発",
+        "失敗する例から始め、必要な変更を実装してテストを残します。"
+      ],
+      "tl-reproduce": [
+        "不具合の再現",
+        "再現手順を絞り込み、正常な比較例と発生頻度を記録します。"
+      ],
+      "tl-root-cause": [
+        "原因の切り分け",
+        "最初の差異を見つけ、条件を一つずつ変えて仮説を検証します。"
+      ],
+      "tl-change-review": [
+        "変更点のレビュー",
+        "呼び出し元と保存データへの影響を調べ、根拠のある指摘に優先順位を付けます。"
+      ],
+      "tl-regression": [
+        "回帰テスト",
+        "変更箇所、関連機能、互換性を確認し、残るリスクを記録します。"
+      ]
+    }
+  }
+}

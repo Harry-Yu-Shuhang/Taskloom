@@ -1,0 +1,1 @@
+Run node Scripts/prepare.mjs Portable/bundle before building.

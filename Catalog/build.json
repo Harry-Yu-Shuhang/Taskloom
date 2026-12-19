@@ -1,0 +1,78 @@
+[
+  {
+    "id": "plan",
+    "title": "项目规划",
+    "subtitle": "把交付范围、依赖关系和验收标准排成可执行的计划。",
+    "prompt": "三个人要在两周内办一场 80 人的客户交流会，场地已定。请拆出里程碑、分工和验收清单，标明哪些任务可以并行。",
+    "category": "协作",
+    "keywords": ["项目规划", "项目计划", "项目排期", "里程碑", "工作分解", "拆解任务", "任务拆解", "排期", "项目分工", "工期", "交付计划", "并行任务", "项目管理", "项目进度", "分配任务", "project planning", "project plan", "milestones", "project schedule"],
+    "source": {
+      "repo": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/templates/commands/tasks.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/LICENSE"
+    },
+    "stages": [
+      {"title": "界定范围", "role": "项目负责人", "goal": "列出首批交付物、已知约束和可延后事项，标出会改变资源需求的假设。", "skills": ["tl-project-scope"], "modelHint": "reasoning"},
+      {"title": "安排分工", "role": "项目统筹", "goal": "从交付日倒排里程碑，标注负责角色、前置条件和可并行任务，检查人手冲突。", "skills": ["tl-milestones"], "modelHint": "reasoning"},
+      {"title": "制定验收", "role": "交付负责人", "goal": "为每个里程碑列出可观察的通过标准、核验方法和延期时可缩减的范围。", "skills": ["tl-acceptance-cases"], "modelHint": "efficient"}
+    ]
+  },
+  {
+    "id": "feature",
+    "title": "功能开发",
+    "subtitle": "用验收样例驱动实现，交付最小改动和测试结果。",
+    "prompt": "给现有订单列表增加按日期范围筛选的功能，保留已有排序，覆盖空结果和起止日期填反的情况。",
+    "category": "开发",
+    "keywords": ["功能开发", "开发功能", "新增功能", "增加功能", "实现功能", "添加功能", "实现一个", "增加一个", "前端开发", "开发一个", "开发应用", "写代码", "筛选功能", "实现接口", "编程", "测试驱动开发", "TDD", "implement a feature", "add a feature", "feature development", "test-driven development"],
+    "source": {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+    },
+    "stages": [
+      {"title": "明确行为", "role": "需求分析师", "goal": "检查现有行为，给出正常、边界和无效输入的验收样例，注明哪些旧行为必须保留。", "skills": ["tl-acceptance-cases"], "modelHint": "reasoning"},
+      {"title": "逐步实现", "role": "开发工程师", "goal": "先确认测试因缺少目标行为而失败，再以最小改动让测试通过，保留可重复的检查。", "skills": ["tl-test-first"], "modelHint": "reasoning"},
+      {"title": "回归验证", "role": "测试工程师", "goal": "核对新行为与关联功能，列出改动位置、测试命令、实际结果及尚未验证的情形。", "skills": ["tl-regression"], "modelHint": "efficient"}
+    ]
+  },
+  {
+    "id": "debug",
+    "title": "故障排查",
+    "subtitle": "复现异常、验证根因，给出最小修复及回归证据。",
+    "prompt": "订单列表翻到第二页后切换筛选条件，偶尔会出现空白。请复现并定位原因，修复后确认分页仍然正常。",
+    "category": "开发",
+    "keywords": ["故障排查", "定位原因", "复现", "修复", "报错", "偶发", "异常", "崩溃", "闪退", "排查", "调试", "排错", "失败", "根因", "bug", "debug", "troubleshoot", "reproduce", "root cause", "fix a bug"],
+    "source": {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+    },
+    "stages": [
+      {"title": "复现现象", "role": "测试工程师", "goal": "记录环境和最短触发步骤，保留正常对照与失败频率，明确哪些现象尚未复现。", "skills": ["tl-reproduce"], "modelHint": "efficient"},
+      {"title": "定位原因", "role": "诊断工程师", "goal": "沿数据流找到首次分歧，每次只改一个因素验证假设，列出支持或推翻判断的证据。", "skills": ["tl-root-cause"], "modelHint": "reasoning"},
+      {"title": "验证修复", "role": "开发工程师", "goal": "按授权范围提出或实施最小修复，重放故障样例与正常对照，说明回归结果和剩余风险。", "skills": ["tl-test-first", "tl-regression"], "modelHint": "reasoning"}
+    ]
+  },
+  {
+    "id": "review",
+    "title": "代码审查",
+    "subtitle": "按影响排序审查意见，附上代码位置和验证方法。",
+    "prompt": "审查当前分支相对主分支的改动，重点检查旧数据兼容性和重复提交。按严重性给出具体位置和复现条件，保留代码原样。",
+    "category": "开发",
+    "keywords": ["代码审查", "代码评审", "审查代码", "审阅代码", "审查改动", "审查当前分支", "检查提交", "合并请求", "审查", "评审代码", "code review", "pull request", "审查 PR", "审查PR", "review a PR", "review the changes"],
+    "source": {
+      "repo": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/instructions/code-review-generic.instructions.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/LICENSE"
+    },
+    "stages": [
+      {"title": "梳理差异", "role": "代码审查员", "goal": "确认比较基线和改动目的，追踪受影响的调用方与数据格式，区分新增问题和既有行为。", "skills": ["tl-change-review"], "modelHint": "reasoning"},
+      {"title": "核实影响", "role": "测试工程师", "goal": "选择能暴露问题的边界样例，核查测试能否捕捉回归，分开记录实测结果和静态推断。", "skills": ["tl-acceptance-cases", "tl-regression"], "modelHint": "reasoning"},
+      {"title": "整理意见", "role": "技术负责人", "goal": "按影响排序，逐条给出位置、触发条件和最小修正建议。无阻塞项时说明检查范围和盲区。", "skills": ["tl-change-review"], "modelHint": "efficient"}
+    ]
+  }
+]

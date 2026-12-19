@@ -1,0 +1,286 @@
+[
+  {
+    "id": "research",
+    "title": "调研对比",
+    "subtitle": "用同一组标准比较候选方案，给出带出处的建议。",
+    "category": "研究",
+    "prompt": "对比 Obsidian、Joplin 和 Logseq，帮我挑一款能在 Mac 和 Windows 上离线使用、方便导出 Markdown 的笔记工具。",
+    "keywords": [
+      "调研对比",
+      "竞品分析",
+      "竞品调研",
+      "市场调研",
+      "对比",
+      "比较",
+      "选型",
+      "选购",
+      "优缺点",
+      "横向评测",
+      "哪款",
+      "哪个好",
+      "选哪个",
+      "调研",
+      "compare",
+      "comparison",
+      "competitive analysis",
+      "which is better",
+      "research"
+    ],
+    "source": {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/competitive-brief/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/LICENSE"
+    },
+    "stages": [
+      {
+        "title": "明确标准",
+        "role": "需求分析师",
+        "goal": "整理使用场景和候选项，区分必须满足的条件与加分项，给出逐项验证办法。",
+        "skills": [
+          "tl-scope"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "查证资料",
+        "role": "资料研究员",
+        "goal": "按候选项核对一手资料，记录链接、日期和适用条件，单列有分歧或尚未证实的说法。",
+        "skills": [
+          "tl-evidence"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "横向比较",
+        "role": "评估员",
+        "goal": "制作同口径对照表，标出每个选项的限制、额外成本和尚未确认的项目。",
+        "skills": [
+          "tl-compare"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "给出建议",
+        "role": "决策顾问",
+        "goal": "给出首选和备选，说明哪些条件会改变结论，再列一项可亲自完成的验证。",
+        "skills": [
+          "tl-acceptance"
+        ],
+        "modelHint": "reasoning"
+      }
+    ]
+  },
+  {
+    "id": "document",
+    "title": "方案撰写",
+    "subtitle": "把初步想法整理成可供评审的方案和验收清单。",
+    "category": "办公",
+    "prompt": "为客服团队写一页项目方案，试行两周的新人答疑手册。每周最多投入 4 小时，说明分工、试点范围和验收办法。",
+    "keywords": [
+      "方案撰写",
+      "写方案",
+      "项目方案",
+      "写一份方案",
+      "方案文档",
+      "试点方案",
+      "实施方案",
+      "立项",
+      "立项书",
+      "需求文档",
+      "产品需求",
+      "提案",
+      "需求说明",
+      "决策稿",
+      "撰写文档",
+      "起草文档",
+      "prd",
+      "write a proposal",
+      "proposal",
+      "project proposal",
+      "product requirements",
+      "feature spec"
+    ],
+    "source": {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/write-spec/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/LICENSE"
+    },
+    "stages": [
+      {
+        "title": "梳理需求",
+        "role": "需求分析师",
+        "goal": "写明谁遇到什么问题、评审人要做哪项决定，以及本次的资源上限和范围边界。",
+        "skills": [
+          "tl-scope"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "起草方案",
+        "role": "方案作者",
+        "goal": "从建议和理由写起，展开实施步骤、所需资源及主要风险，明确需要拍板的事项。",
+        "skills": [
+          "tl-proposal"
+        ],
+        "modelHint": "creative"
+      },
+      {
+        "title": "安排分工",
+        "role": "项目协调员",
+        "goal": "按先后顺序列出交付物、责任角色、时间和依赖关系，检查总投入能否满足约束。",
+        "skills": [
+          "tl-actions"
+        ],
+        "modelHint": "efficient"
+      },
+      {
+        "title": "验收评审",
+        "role": "评审人",
+        "goal": "逐项目标给出可复查的验收办法，标明待确认指标，整合成符合篇幅要求的终稿。",
+        "skills": [
+          "tl-acceptance"
+        ],
+        "modelHint": "reasoning"
+      }
+    ]
+  },
+  {
+    "id": "meeting",
+    "title": "会议纪要",
+    "subtitle": "整理决议、待确认问题和带负责人的行动清单。",
+    "category": "办公",
+    "prompt": "整理这段周会记录。决定先开放 20 个试用名额。小林周四前交报名表，小周负责测试，截止时间未定。是否扩容，下周再议。",
+    "keywords": [
+      "会议纪要",
+      "周会记录",
+      "会议记录",
+      "整理会议",
+      "会后跟进",
+      "会议转写",
+      "会议总结",
+      "讨论纪要",
+      "会后行动",
+      "开会记录",
+      "会议要点",
+      "行动项",
+      "meeting minutes",
+      "meeting notes",
+      "meeting transcript",
+      "meeting summary",
+      "action items"
+    ],
+    "source": {
+      "repo": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/meeting-minutes/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/LICENSE"
+    },
+    "stages": [
+      {
+        "title": "整理决议",
+        "role": "记录员",
+        "goal": "按议题提炼明确决定、理由和悬而未决的问题，保留可回查的记录位置。",
+        "skills": [
+          "tl-minutes"
+        ],
+        "modelHint": "efficient"
+      },
+      {
+        "title": "拆分行动",
+        "role": "跟进人",
+        "goal": "列明各项交付物、负责人、截止时间和前置条件，缺少的承诺统一标为待确认。",
+        "skills": [
+          "tl-actions"
+        ],
+        "modelHint": "efficient"
+      },
+      {
+        "title": "核对纪要",
+        "role": "复核人",
+        "goal": "逐项回查原始记录，核对人名、数字、期限和决策状态，交付纪要与待确认清单。",
+        "skills": [
+          "tl-evidence"
+        ],
+        "modelHint": "reasoning"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "title": "数据分析",
+    "subtitle": "核验数据口径，拆解指标变化并给出下一步建议。",
+    "category": "研究",
+    "prompt": "分析近两周的转化漏斗。上周访问 1200 人、试用 180 人、付费 36 人，本周分别为 1500、195、39 人。哪个环节最值得优化？",
+    "keywords": [
+      "数据分析",
+      "数据报告",
+      "指标分析",
+      "分析表格",
+      "分析数据",
+      "转化率",
+      "转化漏斗",
+      "同比",
+      "环比",
+      "趋势分析",
+      "漏斗分析",
+      "数据洞察",
+      "数据清洗",
+      "数据集",
+      "统计分析",
+      "指标变化",
+      "csv",
+      "excel",
+      "data analysis",
+      "analyze data",
+      "analyse data",
+      "conversion rate",
+      "funnel analysis"
+    ],
+    "source": {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/analyze/SKILL.md",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/LICENSE"
+    },
+    "stages": [
+      {
+        "title": "核验数据",
+        "role": "数据核查员",
+        "goal": "说明数据粒度、时间范围与指标定义，检查缺失、重复、异常值和不可比的时间段。",
+        "skills": [
+          "tl-data-check"
+        ],
+        "modelHint": "efficient"
+      },
+      {
+        "title": "计算指标",
+        "role": "数据分析师",
+        "goal": "列出关键公式和对照表，区分数量与比率变化，标出影响最大的环节和可疑假设。",
+        "skills": [
+          "tl-metrics"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "复核结论",
+        "role": "分析复核人",
+        "goal": "从原始数据独立复算关键结果，核清样本和分母，区分已验证的事实与待验证的解释。",
+        "skills": [
+          "tl-evidence"
+        ],
+        "modelHint": "reasoning"
+      },
+      {
+        "title": "设计验证",
+        "role": "业务分析师",
+        "goal": "先用一句话回答业务问题，再附精简数据表和局限，提出一项能验证判断的后续行动。",
+        "skills": [
+          "tl-acceptance"
+        ],
+        "modelHint": "reasoning"
+      }
+    ]
+  }
+]
